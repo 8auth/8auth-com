@@ -1,0 +1,74 @@
+/* 8auth brand system v1.0 — terminal-native
+   Dark is the default theme. Light mode is a documented inversion, not a second brand. */
+:root {
+  /* ground */
+  --8-void: #08090A;
+  --8-panel: #0C0E11;
+  --8-raised: #101317;
+  --8-line: rgb(242 241 238 / .09);
+  --8-line-strong: rgb(242 241 238 / .16);
+
+  /* type */
+  --8-paper: #F2F1EE;
+  --8-text-2: #C9CFD4;
+  --8-muted: #9BA1A7;
+  --8-dim: #6A7076;
+
+  /* accent — the only brand hue: phosphor green */
+  --8-phosphor: #6EE7A0;
+  --8-phosphor-hi: #A6F5C6;
+  --8-phosphor-lo: #14805C;
+  --8-phosphor-wash: rgb(110 231 160 / .07);
+
+  /* functional — same meaning in CLI, docs and UI */
+  --8-verified: #6EE7A0;   /* same hue as the accent, on purpose */
+  --8-denied: #FF6B57;
+  --8-warning: #FFD166;
+
+  /* product wayfinding — labels and nav only, never the mark */
+  --8-p-secrets: #6EE7A0;
+  --8-p-identity: #A78BFA;
+  --8-p-access: #5EEAD4;
+  --8-p-audit: #C9CFD4;
+
+  /* neutral ramp */
+  --8-n-950: #08090A; --8-n-900: #0C0E11; --8-n-850: #101317; --8-n-800: #171B20;
+  --8-n-700: #2A2F35; --8-n-600: #4A5057; --8-n-500: #6A7076; --8-n-400: #9BA1A7;
+  --8-n-300: #C9CFD4; --8-n-200: #E4E4E1; --8-n-100: #F2F1EE;
+
+  /* phosphor ramp */
+  --8-a-950: #06231A; --8-a-900: #0A3A2A; --8-a-800: #0F5C42; --8-a-700: #14805C;
+  --8-a-600: #2FB57F; --8-a-500: #6EE7A0; --8-a-400: #A6F5C6;
+
+  /* geometry — rounded, not soft */
+  --8-r-sm: 6px;
+  --8-r-md: 10px;
+  --8-r-lg: 12px;
+  --8-r-icon: 22.7%;      /* app icon corner: 116/512 */
+
+  /* type */
+  --8-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --8-sans: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+  --8-tracking-display: -.055em;
+  --8-tracking-heading: -.04em;
+  --8-tracking-label: .12em;
+
+  /* motion — fast and causal */
+  --8-motion: 140ms cubic-bezier(.2,.6,.3,1);
+}
+
+[data-theme="light"] {
+  --8-void: #F2F1EE;
+  --8-panel: #FFFFFF;
+  --8-raised: #FAF9F6;
+  --8-line: rgb(14 16 19 / .12);
+  --8-line-strong: rgb(14 16 19 / .22);
+  --8-paper: #0E1013;
+  --8-text-2: #2A2F35;
+  --8-muted: #4A5057;
+  --8-dim: #6A7076;
+  --8-phosphor: #0F5C42;      /* darkened for contrast on paper */
+  --8-phosphor-hi: #0A3A2A;
+  --8-verified: #067647;
+  --8-denied: #C13A28;
+}

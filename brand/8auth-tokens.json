@@ -1,0 +1,149 @@
+{
+  "$meta": {
+    "name": "8auth brand system",
+    "version": "1.0.0",
+    "supersedes": "0.1.0",
+    "theme": "dark-first"
+  },
+  "ground": {
+    "void": "#08090A",
+    "panel": "#0C0E11",
+    "raised": "#101317",
+    "line": "rgba(242,241,238,0.09)",
+    "lineStrong": "rgba(242,241,238,0.16)"
+  },
+  "text": {
+    "paper": "#F2F1EE",
+    "secondary": "#C9CFD4",
+    "muted": "#9BA1A7",
+    "dim": "#6A7076"
+  },
+  "accent": {
+    "phosphor": "#6EE7A0",
+    "hi": "#A6F5C6",
+    "lo": "#14805C",
+    "wash": "rgba(110,231,160,0.07)"
+  },
+  "functional": {
+    "verified": "#6EE7A0",
+    "denied": "#FF6B57",
+    "warning": "#FFD166"
+  },
+  "products": {
+    "secrets": "#6EE7A0",
+    "identity": "#A78BFA",
+    "access": "#5EEAD4",
+    "audit": "#C9CFD4"
+  },
+  "ramps": {
+    "neutral": [
+      "#08090A",
+      "#0C0E11",
+      "#101317",
+      "#171B20",
+      "#2A2F35",
+      "#4A5057",
+      "#6A7076",
+      "#9BA1A7",
+      "#C9CFD4",
+      "#E4E4E1",
+      "#F2F1EE"
+    ],
+    "phosphor": [
+      "#2A1A06",
+      "#5C3506",
+      "#8C500A",
+      "#2E8F5E",
+      "#2FB57F",
+      "#6EE7A0",
+      "#A6F5C6"
+    ]
+  },
+  "radius": {
+    "sm": 6,
+    "md": 10,
+    "lg": 12,
+    "appIcon": "22.7%"
+  },
+  "fonts": {
+    "mono": "IBM Plex Mono",
+    "sans": "IBM Plex Sans",
+    "alternate": {
+      "display": "Space Grotesk",
+      "mono": "JetBrains Mono"
+    }
+  },
+  "type": {
+    "display": {
+      "family": "mono",
+      "weight": 600,
+      "tracking": "-0.055em",
+      "lineHeight": 0.98
+    },
+    "heading": {
+      "family": "mono",
+      "weight": 600,
+      "tracking": "-0.04em",
+      "lineHeight": 1.1
+    },
+    "body": {
+      "family": "sans",
+      "weight": 450,
+      "size": 16,
+      "lineHeight": 1.6
+    },
+    "label": {
+      "family": "mono",
+      "weight": 600,
+      "size": 11,
+      "tracking": "0.12em",
+      "transform": "uppercase"
+    },
+    "code": {
+      "family": "mono",
+      "weight": 400,
+      "size": 13.5,
+      "lineHeight": 1.95
+    }
+  },
+  "mark": {
+    "construction": {
+      "grid": 512,
+      "upper": {
+        "R": 88,
+        "r": 48,
+        "cy": 164
+      },
+      "lower": {
+        "R": 112,
+        "r": 72,
+        "cy": 324
+      },
+      "stroke": 40,
+      "centreDistance": 160,
+      "tangency": [
+        "R1+r2=d",
+        "r1+R2=d"
+      ]
+    },
+    "minSize": {
+      "aperture": 24,
+      "cell": 16
+    },
+    "glyphScaleInContainer": 0.74
+  },
+  "cli": {
+    "glyphs": {
+      "ok": "✓",
+      "denied": "✗",
+      "warning": "!",
+      "narration": "‣"
+    },
+    "mask": "••••••••••••",
+    "noColorEnv": "NO_COLOR"
+  },
+  "motion": {
+    "duration": 140,
+    "easing": "cubic-bezier(.2,.6,.3,1)"
+  }
+}

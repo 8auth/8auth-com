@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>8auth brand system</title>
+<link rel="icon" type="image/svg+xml" href="../brand/marks/8auth-favicon-16.svg">
+<script src="../assets/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<meta name="description" content="8auth brand system v1.0 — terminal-native identity for open-source security infrastructure."></meta>
+<link rel="preconnect" href="https://fonts.googleapis.com"></link>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"></link>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;450;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;700&display=swap"></link>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#08090A;color:#F2F1EE;font-family:'IBM Plex Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:#6EE7A0;text-decoration:none}
+  a:hover{color:#A6F5C6}
+  ::selection{background:#6EE7A0;color:#0E1013}
+</style>
+</helmet>
+
+<div ref="{{ rootRef }}" style="--a:#6EE7A0;background:#08090A;min-height:100vh;overflow-x:hidden">
+
+  <header style="position:sticky;top:0;z-index:40;backdrop-filter:blur(14px);background:rgba(8,9,10,.85);border-bottom:1px solid rgba(242,241,238,.08)">
+    <div style="width:min(1320px,calc(100% - 48px));margin:0 auto;min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:24px">
+      <div style="display:flex;align-items:center;gap:11px">
+        <svg viewBox="0 0 512 512" style="width:24px;height:24px;color:var(--a,#6EE7A0);display:block" aria-label="8auth"><path fill="currentColor" fill-rule="evenodd" d="M256 76a88 88 0 1 0 0 176 88 88 0 1 0 0-176Zm0 40a48 48 0 1 1 0 96 48 48 0 1 1 0-96Z"></path><path fill="currentColor" fill-rule="evenodd" d="M256 212a112 112 0 1 0 0 224 112 112 0 1 0 0-224Zm0 40a72 72 0 1 1 0 144 72 72 0 1 1 0-144Zm0 26a28 28 0 0 1 13.5 52.5L277 380h-42l7.5-49.5A28 28 0 0 1 256 278Z"></path></svg>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:15px;font-weight:600;letter-spacing:-.02em">8auth</span>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:15px;color:#6A7076">/ brand v1.0</span>
+      </div>
+      <nav style="display:flex;align-items:center;gap:2px;font-family:'IBM Plex Mono',monospace;font-size:12px;flex-wrap:wrap">
+        <a href="#why" style="padding:7px 9px;color:#9BA1A7">00 why</a>
+        <a href="#mark" style="padding:7px 9px;color:#9BA1A7">01 mark</a>
+        <a href="#color" style="padding:7px 9px;color:#9BA1A7">02 color</a>
+        <a href="#type" style="padding:7px 9px;color:#9BA1A7">03 type</a>
+        <a href="#cli" style="padding:7px 9px;color:#9BA1A7">04 cli</a>
+        <a href="#icons" style="padding:7px 9px;color:#9BA1A7">05 icons</a>
+        <a href="#arch" style="padding:7px 9px;color:#9BA1A7">06 arch</a>
+        <a href="#voice" style="padding:7px 9px;color:#9BA1A7">07 voice</a>
+        <a href="#tokens" style="padding:7px 9px;color:#9BA1A7">08 tokens</a>
+        <a href="../" style="padding:7px 11px;margin-left:6px;border:1px solid rgba(242,241,238,.16);border-radius:6px;color:#F2F1EE">landing page ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <section style="width:min(1320px,calc(100% - 48px));margin:0 auto;padding:84px 0 0">
+    <div style="display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:60px;align-items:end">
+      <div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--a,#6EE7A0);font-weight:600">Brand system · v1.0 · supersedes v0.1</div>
+        <h1 style="margin:24px 0 0;font-family:'IBM Plex Mono',monospace;font-size:clamp(44px,6.4vw,96px);font-weight:600;line-height:.92;letter-spacing:-.06em">Built for the<br>terminal it<br>lives in.</h1>
+        <p style="margin:28px 0 0;max-width:640px;font-size:19px;line-height:1.5;color:#9BA1A7;text-wrap:pretty">8auth ships as binaries, flags, and exit codes. The identity is drawn from that surface rather than borrowed from enterprise security marketing — dark by default, monospaced where it counts, one accent that reads like phosphor and nothing else.</p>
+      </div>
+      <div style="border:1px solid rgba(242,241,238,.11);border-radius:12px;background:#0C0E11;padding:26px;display:grid;gap:18px;justify-items:center">
+        <svg viewBox="0 0 512 512" style="width:104px;height:104px;color:var(--a,#6EE7A0);display:block" aria-label="8auth mark"><path fill="currentColor" fill-rule="evenodd" d="M256 76a88 88 0 1 0 0 176 88 88 0 1 0 0-176Zm0 40a48 48 0 1 1 0 96 48 48 0 1 1 0-96Z"></path><path fill="currentColor" fill-rule="evenodd" d="M256 212a112 112 0 1 0 0 224 112 112 0 1 0 0-224Zm0 40a72 72 0 1 1 0 144 72 72 0 1 1 0-144Zm0 26a28 28 0 0 1 13.5 52.5L277 380h-42l7.5-49.5A28 28 0 0 1 256 278Z"></path></svg>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;color:#6A7076;text-align:center">PRIMARY MARK · TANGENT CONSTRUCTION</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="why" style="width:min(1320px,calc(100% - 48px));margin:0 auto;padding:96px 0 0">
+    <div style="display:flex;align-items:baseline;gap:16px;border-bottom:1px solid rgba(242,241,238,.09);padding-bottom:18px">
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--a,#6EE7A0);letter-spacing:.14em;font-weight:600">00</span>
+      <h2 style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:clamp(26px,3vw,38px);font-weight:600;letter-spacing:-.045em">What changed, and why</h2>
+    </div>
+    <p style="margin:24px 0 26px;max-width:840px;font-size:17px;line-height:1.6;color:#9BA1A7">v0.1 had the right strategy and the wrong surface. Its positioning, claims guardrails, and endorsed product architecture are kept almost intact below. Its visual decisions were the defaults of the category it is trying to displace.</p>
+    <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:rgba(242,241,238,.09);border:1px solid rgba(242,241,238,.09)">
+      <div style="background:#0A0C0E;padding:24px">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#FF6B57;margin-bottom:12px">Was · blue gradient</div>
+        <p style="margin:0;font-size:14.5px;line-height:1.6;color:#9BA1A7">A blue gradient rounded-square is the house style of every security dashboard, and gradients survive neither a 16 px favicon nor a one-colour laser etch.</p>
+        <div style="margin-top:16px;font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#6EE7A0">Now · one flat colour</div>
+      </div>
+      <div style="background:#0A0C0E;padding:24px">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#FF6B57;margin-bottom:12px">Was · Inter</div>
+        <p style="margin:0;font-size:14.5px;line-height:1.6;color:#9BA1A7">Inter is the most-used interface face on earth. It cannot make a small project look like it has a point of view.</p>
+        <div style="margin-top:16px;font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#6EE7A0">Now · IBM Plex Mono leads</div>
+      </div>
+      <div style="background:#0A0C0E;padding:24px">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#FF6B57;margin-bottom:12px">Was · light SaaS canvas</div>
+        <p style="margin:0;font-size:14.5px;line-height:1.6;color:#9BA1A7">The product has no web UI in its five-minute path. Presenting it on white marketing cards described software that doesn't exist.</p>
+        <div style="margin-top:16px;font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#6EE7A0">Now · dark-first, terminal-native</div>
+      </div>
+      <div style="background:#0A0C0E;padding:24px">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#FF6B57;margin-bottom:12px">Was · soft mark geometry</div>
+        <p style="margin:0;font-size:14.5px;line-height:1.6;color:#9BA1A7">Overlapping loops cut chunks out of both counters and the keyhole floated off-centre. It read as a blob at small sizes.</p>
+        <div style="margin-top:16px;font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#6EE7A0">Now · tangent construction</div>
+      </div>
+    </div>
+    <div style="margin-top:16px;border-left:2px solid var(--a,#6EE7A0);padding:6px 0 6px 26px">
+      <p style="margin:0;max-width:900px;font-family:'IBM Plex Mono',monospace;font-size:21px;line-height:1.45;letter-spacing:-.025em;color:#F2F1EE">The brand has one job: make a two-person project reading `8sm --help` at 1 a.m. believe the people who wrote it are careful.</p>
+    </div>
+  </section>
+
+  <section id="mark" style="width:min(1320px,calc(100% - 48px));margin:0 auto;padding:96px 0 0">
+    <div style="display:flex;align-items:baseline;gap:16px;border-bottom:1px solid rgba(242,241,238,.09);padding-bottom:18px">
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--a,#6EE7A0);letter-spacing:.14em;font-weight:600">01</span>
+      <h2 style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:clamp(26px,3vw,38px);font-weight:600;letter-spacing:-.045em">The mark</h2>
+    </div>
+    <p style="margin:24px 0 30px;max-width:840px;font-size:17px;line-height:1.6;color:#9BA1A7">The 8-as-lock concept is genuinely ownable and it stays. Two options for how it is drawn: a circular construction for the identity, and a squared cell glyph for type-adjacent and very small contexts. They are the same idea at two resolutions — use both, not one or the other.</p>
+
+    <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px">
+      <div style="border:1px solid var(--a,#6EE7A0);border-radius:12px;background:#0C0E11;overflow:hidden">
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-bottom:1px solid rgba(242,241,238,.09)">
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600;color:#F2F1EE">Option A · Aperture</span>
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;padding:4px 8px;border-radius:4px;background:var(--a,#6EE7A0);color:#0E1013;font-weight:600">RECOMMENDED · PRIMARY</span>
+        </div>
+        <div style="display:grid;place-items:center;padding:52px 0;background:#08090A">
+          <svg viewBox="0 0 512 512" style="width:176px;height:176px;color:var(--a,#6EE7A0);display:block" aria-label="Option A mark"><path fill="currentColor" fill-rule="evenodd" d="M256 76a88 88 0 1 0 0 176 88 88 0 1 0 0-176Zm0 40a48 48 0 1 1 0 96 48 48 0 1 1 0-96Z"></path><path fill="currentColor" fill-rule="evenodd" d="M256 212a112 112 0 1 0 0 224 112 112 0 1 0 0-224Zm0 40a72 72 0 1 1 0 144 72 72 0 1 1 0-144Zm0 26a28 28 0 0 1 13.5 52.5L277 380h-42l7.5-49.5A28 28 0 0 1 256 278Z"></path></svg>
+        </div>
+        <div style="padding:22px 20px 24px;border-top:1px solid rgba(242,241,238,.09)">
+          <p style="margin:0;font-size:14.5px;line-height:1.6;color:#9BA1A7">Four circles, one ring weight, one keyhole. Both counters stay perfect circles because the loops are sized to meet exactly — nothing is cut, nothing is fudged. Use for the app icon, the wordmark lockup, docs, and social.</p>
+        </div>
+      </div>
+      <div style="border:1px solid rgba(242,241,238,.11);border-radius:12px;background:#0C0E11;overflow:hidden">
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-bottom:1px solid rgba(242,241,238,.09)">
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600;color:#F2F1EE">Option B · Cell</span>
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;padding:4px 8px;border-radius:4px;border:1px solid rgba(242,241,238,.2);color:#9BA1A7;font-weight:600">SECONDARY · TYPE-ADJACENT</span>
+        </div>
+        <div style="display:grid;place-items:center;padding:52px 0;background:#08090A">
+          <svg viewBox="0 0 512 512" style="width:176px;height:176px;color:#F2F1EE;display:block" aria-label="Option B mark">
+            <path fill="currentColor" fill-rule="evenodd" d="M198 76h116a30 30 0 0 1 30 30v116a30 30 0 0 1-30 30H198a30 30 0 0 1-30-30V106a30 30 0 0 1 30-30Zm22 40h72a12 12 0 0 1 12 12v72a12 12 0 0 1-12 12h-72a12 12 0 0 1-12-12v-72a12 12 0 0 1 12-12Z"></path>
+            <path fill="currentColor" fill-rule="evenodd" d="M182 212h148a38 38 0 0 1 38 38v148a38 38 0 0 1-38 38H182a38 38 0 0 1-38-38V250a38 38 0 0 1 38-38Zm18 40h112a16 16 0 0 1 16 16v112a16 16 0 0 1-16 16H200a16 16 0 0 1-16-16V268a16 16 0 0 1 16-16Z"></path>
+            <path fill="currentColor" d="M240 284h32a12 12 0 0 1 12 12v36a12 12 0 0 1-12 12h-32a12 12 0 0 1-12-12v-36a12 12 0 0 1 12-12Zm2 56h28l6 40h-40Z"></path>
+          </svg>
+        </div>
+        <div style="padding:22px 20px 24px;border-top:1px solid rgba(242,241,238,.09)">
+          <p style="margin:0;font-size:14.5px;line-height:1.6;color:#9BA1A7">The same construction squared onto a monospace cell — it sits in a line of code like a character. Use for the 16 px favicon, CLI splash, sticker sheets, and anywhere the mark abuts mono type.</p>
+        </div>
+      </div>
+    </div>
+
+    <div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:16px">
+      <div style="border:1px solid rgba(242,241,238,.11);border-radius:12px;background:#0C0E11;padding:26px 28px 30px">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#9BA1A7;margin-bottom:20px">Construction · 512 unit grid</div>
+        <div style="display:flex;gap:32px;align-items:center;flex-wrap:wrap">
+          <svg viewBox="0 0 512 512" style="width:230px;height:230px;display:block;flex:0 0 auto">
+            <rect x="0" y="0" width="512" height="512" fill="#08090A"></rect>
+            <g stroke="rgba(242,241,238,.09)" stroke-width="1"><path d="M256 0V512M0 256H512M144 0V512M368 0V512M0 76H512M0 212H512M0 252H512M0 436H512"></path></g>
+            <circle cx="256" cy="164" r="88" fill="none" stroke="#9BA1A7" stroke-width="1.5" stroke-dasharray="4 4"></circle>
+            <circle cx="256" cy="324" r="112" fill="none" stroke="#9BA1A7" stroke-width="1.5" stroke-dasharray="4 4"></circle>
+            <path fill="rgba(110,231,160,.9)" fill-rule="evenodd" d="M256 76a88 88 0 1 0 0 176 88 88 0 1 0 0-176Zm0 40a48 48 0 1 1 0 96 48 48 0 1 1 0-96Z"></path>
+            <path fill="rgba(110,231,160,.9)" fill-rule="evenodd" d="M256 212a112 112 0 1 0 0 224 112 112 0 1 0 0-224Zm0 40a72 72 0 1 1 0 144 72 72 0 1 1 0-144Zm0 26a28 28 0 0 1 13.5 52.5L277 380h-42l7.5-49.5A28 28 0 0 1 256 278Z"></path>
+            <g stroke="#FF6B57" stroke-width="2"><path d="M228 212H284M228 252H284"></path></g>
+          </svg>
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:12.5px;line-height:2.1;color:#9BA1A7;min-width:210px">
+            <div>upper ring <span style="color:#F2F1EE">R 88 · r 48</span></div>
+            <div>lower ring <span style="color:#F2F1EE">R 112 · r 72</span></div>
+            <div>stroke <span style="color:#F2F1EE">40 units, constant</span></div>
+            <div>centres <span style="color:#F2F1EE">160 units apart</span></div>
+            <div style="height:10px"></div>
+            <div style="color:#FF6B57">two tangencies, not an overlap:</div>
+            <div>R₁ + r₂ = d <span style="color:#F2F1EE">88 + 72 = 160</span></div>
+            <div>r₁ + R₂ = d <span style="color:#F2F1EE">48 + 112 = 160</span></div>
+            <div style="height:10px"></div>
+            <div style="color:#6A7076">so both counters stay whole</div>
+          </div>
+        </div>
+      </div>
+      <div style="display:grid;gap:16px">
+        <div style="border:1px solid rgba(242,241,238,.11);border-radius:12px;background:#0C0E11;padding:26px 28px">
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#9BA1A7;margin-bottom:18px">Lockups</div>
+          <div style="display:grid;gap:20px">
+            <div style="display:flex;align-items:center;gap:14px;padding:20px;background:#08090A;border-radius:8px">
+              <svg viewBox="0 0 512 512" style="width:44px;height:44px;color:var(--a,#6EE7A0);display:block;flex:0 0 auto" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M256 76a88 88 0 1 0 0 176 88 88 0 1 0 0-176Zm0 40a48 48 0 1 1 0 96 48 48 0 1 1 0-96Z"></path><path fill="currentColor" fill-rule="evenodd" d="M256 212a112 112 0 1 0 0 224 112 112 0 1 0 0-224Zm0 40a72 72 0 1 1 0 144 72 72 0 1 1 0-144Zm0 26a28 28 0 0 1 13.5 52.5L277 380h-42l7.5-49.5A28 28 0 0 1 256 278Z"></path></svg>
+              <div style="font-family:'IBM Plex Mono',monospace;font-size:30px;font-weight:600;letter-spacing:-.045em">8auth</div>
+            </div>
+            <div style="display:flex;align-items:center;gap:14px;padding:20px;background:#08090A;border-radius:8px">
+              <svg viewBox="0 0 512 512" style="width:44px;height:44px;color:var(--a,#6EE7A0);display:block;flex:0 0 auto" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M256 76a88 88 0 1 0 0 176 88 88 0 1 0 0-176Zm0 40a48 48 0 1 1 0 96 48 48 0 1 1 0-96Z"></path><path fill="currentColor" fill-rule="evenodd" d="M256 212a112 112 0 1 0 0 224 112 112 0 1 0 0-224Zm0 40a72 72 0 1 1 0 144 72 72 0 1 1 0-144Zm0 26a28 28 0 0 1 13.5 52.5L277 380h-42l7.5-49.5A28 28 0 0 1 256 278Z"></path></svg>
+              <div style="font-family:'IBM Plex Mono',monospace;font-size:30px;font-weight:600;letter-spacing:-.045em">8auth<span style="color:#6A7076;font-weight:400"> / secrets</span></div>
+            </div>
+            <div style="display:flex;align-items:center;gap:14px;padding:20px;background:var(--a,#6EE7A0);border-radius:8px">
+              <svg viewBox="0 0 512 512" style="width:44px;height:44px;color:#0E1013;display:block;flex:0 0 auto" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M256 76a88 88 0 1 0 0 176 88 88 0 1 0 0-176Zm0 40a48 48 0 1 1 0 96 48 48 0 1 1 0-96Z"></path><path fill="currentColor" fill-rule="evenodd" d="M256 212a112 112 0 1 0 0 224 112 112 0 1 0 0-224Zm0 40a72 72 0 1 1 0 144 72 72 0 1 1 0-144Zm0 26a28 28 0 0 1 13.5 52.5L277 380h-42l7.5-49.5A28 28 0 0 1 256 278Z"></path></svg>
+              <div style="font-family:'IBM Plex Mono',monospace;font-size:30px;font-weight:600;letter-spacing:-.045em;color:#0E1013">8auth</div>
+            </div>
+          </div>
+          <p style="margin:18px 0 0;font-size:13.5px;line-height:1.6;color:#6A7076">Product descriptor is set after a forward slash in the master weight, dimmed — it reads as a path segment, which is what it is. Never a separate logo.</p>
+        </div>
+      </div>
+    </div>
+
+    <div style="border:1px solid rgba(242,241,238,.11);border-radius:12px;background:#0C0E11;padding:28px 30px 30px;margin-top:16px">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-bottom:24px">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#9BA1A7">Wordmark · the 8 stays typographic</div>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;padding:4px 8px;border-radius:4px;border:1px solid rgba(110,231,160,.4);color:var(--a,#6EE7A0);font-weight:600">GREEN 8 WHEN THE MARK IS ABSENT</span>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px">
+        <div>
+          <div style="background:#08090A;border-radius:8px;padding:30px 26px;display:flex;align-items:center;gap:14px;min-height:118px">
+            <svg viewBox="0 0 512 512" style="width:44px;height:44px;color:var(--a,#6EE7A0);display:block;flex:0 0 auto" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M256 76a88 88 0 1 0 0 176 88 88 0 1 0 0-176Zm0 40a48 48 0 1 1 0 96 48 48 0 1 1 0-96Z"></path><path fill="currentColor" fill-rule="evenodd" d="M256 212a112 112 0 1 0 0 224 112 112 0 1 0 0-224Zm0 40a72 72 0 1 1 0 144 72 72 0 1 1 0-144Zm0 26a28 28 0 0 1 13.5 52.5L277 380h-42l7.5-49.5A28 28 0 0 1 256 278Z"></path></svg>
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:34px;font-weight:600;letter-spacing:-.05em">8auth</div>
+          </div>
+          <div style="display:flex;gap:10px;margin-top:14px"><span style="color:var(--a,#6EE7A0);font-family:'IBM Plex Mono',monospace">✓</span><p style="margin:0;font-size:13.5px;line-height:1.6;color:#9BA1A7">Mark present: wordmark is <strong style="color:#F2F1EE;font-weight:500">all paper</strong>. The mark is already carrying the accent — colouring the 8 too gives you two greens fighting across a 14 px gap.</p></div>
+        </div>
+        <div>
+          <div style="background:#08090A;border-radius:8px;padding:30px 26px;display:flex;align-items:center;min-height:118px">
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:34px;font-weight:600;letter-spacing:-.05em"><span style="color:var(--a,#6EE7A0)">8</span>auth</div>
+          </div>
+          <div style="display:flex;gap:10px;margin-top:14px"><span style="color:var(--a,#6EE7A0);font-family:'IBM Plex Mono',monospace">✓</span><p style="margin:0;font-size:13.5px;line-height:1.6;color:#9BA1A7">Mark absent: <strong style="color:#F2F1EE;font-weight:500">green 8, paper "auth"</strong>. This is the type-only lockup — email signatures, slide footers, docs footers, plain-text-adjacent contexts. It ties back to the mark without impersonating it.</p></div>
+        </div>
+        <div>
+          <div style="background:#08090A;border-radius:8px;padding:30px 26px;display:flex;flex-direction:column;gap:16px;justify-content:center;min-height:118px">
+            <div style="display:flex;align-items:center;gap:10px">
+              <svg viewBox="0 0 512 512" style="width:20px;height:20px;color:var(--a,#6EE7A0);display:block;flex:0 0 auto" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M256 76a88 88 0 1 0 0 176 88 88 0 1 0 0-176Zm0 40a48 48 0 1 1 0 96 48 48 0 1 1 0-96Z"></path><path fill="currentColor" fill-rule="evenodd" d="M256 212a112 112 0 1 0 0 224 112 112 0 1 0 0-224Zm0 40a72 72 0 1 1 0 144 72 72 0 1 1 0-144Zm0 26a28 28 0 0 1 13.5 52.5L277 380h-42l7.5-49.5A28 28 0 0 1 256 278Z"></path></svg>
+              <div style="font-family:'IBM Plex Mono',monospace;font-size:15px;font-weight:600;letter-spacing:-.02em"><span style="color:var(--a,#6EE7A0)">8</span>auth<span style="color:#6A7076;font-weight:400"> / secrets</span></div>
+            </div>
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:15px;font-weight:600;letter-spacing:-.02em;color:#F2F1EE">There are 8auth values in <span style="color:var(--a,#6EE7A0)">8</span>auth Secrets.</div>
+          </div>
+          <div style="display:flex;gap:10px;margin-top:14px"><span style="color:#FF6B57;font-family:'IBM Plex Mono',monospace">✗</span><p style="margin:0;font-size:13.5px;line-height:1.6;color:#9BA1A7">Never in nav beside the mark, and never inside a sentence. In running copy the name is one uninterrupted word in the surrounding colour.</p></div>
+        </div>
+      </div>
+      <p style="margin:22px 0 0;padding-top:20px;border-top:1px solid rgba(242,241,238,.09);font-size:13.5px;line-height:1.6;color:#6A7076;max-width:900px">The mark is not a substitute for the character — it is narrower and lighter than a Mono 600 figure because it also has to survive as a 24 px app icon. The 8 in the wordmark is always typeset; the only variable is whether it carries the accent.</p>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px">
+      <div style="border:1px solid rgba(242,241,238,.11);border-radius:12px;background:#0C0E11;padding:26px">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#9BA1A7;margin-bottom:18px">App icon · 512</div>
+        <div style="display:flex;gap:14px;align-items:flex-end;flex-wrap:wrap">
+          <div style="text-align:center">
+            <svg viewBox="0 0 512 512" style="width:96px;height:96px;display:block;border-radius:22px" aria-hidden="true"><rect width="512" height="512" rx="116" fill="#0E1013"></rect><g transform="translate(256 256) scale(.74) translate(-256 -258)"><path fill="var(--a,#6EE7A0)" fill-rule="evenodd" d="M256 76a88 88 0 1 0 0 176 88 88 0 1 0 0-176Zm0 40a48 48 0 1 1 0 96 48 48 0 1 1 0-96Z"></path><path fill="var(--a,#6EE7A0)" fill-rule="evenodd" d="M256 212a112 112 0 1 0 0 224 112 112 0 1 0 0-224Zm0 40a72 72 0 1 1 0 144 72 72 0 1 1 0-144Zm0 26a28 28 0 0 1 13.5 52.5L277 380h-42l7.5-49.5A28 28 0 0 1 256 278Z"></path></g></svg>
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6A7076;margin-top:8px">primary</div>
+          </div>
+          <div style="text-align:center">
+            <svg viewBox="0 0 512 512" style="width:96px;height:96px;display:block;border-radius:22px" aria-hidden="true"><rect width="512" height="512" rx="116" fill="var(--a,#6EE7A0)"></rect><g transform="translate(256 256) scale(.74) translate(-256 -258)"><path fill="#0E1013" fill-rule="evenodd" d="M256 76a88 88 0 1 0 0 176 88 88 0 1 0 0-176Zm0 40a48 48 0 1 1 0 96 48 48 0 1 1 0-96Z"></path><path fill="#0E1013" fill-rule="evenodd" d="M256 212a112 112 0 1 0 0 224 112 112 0 1 0 0-224Zm0 40a72 72 0 1 1 0 144 72 72 0 1 1 0-144Zm0 26a28 28 0 0 1 13.5 52.5L277 380h-42l7.5-49.5A28 28 0 0 1 256 278Z"></path></g></svg>
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6A7076;margin-top:8px">inverse</div>
+          </div>
+        </div>
+        <p style="margin:18px 0 0;font-size:13.5px;line-height:1.6;color:#6A7076">Corner radius 116/512 (22.7%). Glyph at 74% — the container is the clear space.</p>
+      </div>
+      <div style="border:1px solid rgba(242,241,238,.11);border-radius:12px;background:#0C0E11;padding:26px">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#9BA1A7;margin-bottom:18px">Size ladder</div>
+        <div style="display:flex;gap:20px;align-items:flex-end;padding:14px 0">
+          <svg viewBox="0 0 512 512" style="width:64px;height:64px;color:var(--a,#6EE7A0);display:block" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M256 76a88 88 0 1 0 0 176 88 88 0 1 0 0-176Zm0 40a48 48 0 1 1 0 96 48 48 0 1 1 0-96Z"></path><path fill="currentColor" fill-rule="evenodd" d="M256 212a112 112 0 1 0 0 224 112 112 0 1 0 0-224Zm0 40a72 72 0 1 1 0 144 72 72 0 1 1 0-144Zm0 26a28 28 0 0 1 13.5 52.5L277 380h-42l7.5-49.5A28 28 0 0 1 256 278Z"></path></svg>
+          <svg viewBox="0 0 512 512" style="width:32px;height:32px;color:var(--a,#6EE7A0);display:block" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M256 76a88 88 0 1 0 0 176 88 88 0 1 0 0-176Zm0 40a48 48 0 1 1 0 96 48 48 0 1 1 0-96Z"></path><path fill="currentColor" fill-rule="evenodd" d="M256 212a112 112 0 1 0 0 224 112 112 0 1 0 0-224Zm0 40a72 72 0 1 1 0 144 72 72 0 1 1 0-144Zm0 26a28 28 0 0 1 13.5 52.5L277 380h-42l7.5-49.5A28 28 0 0 1 256 278Z"></path></svg>
+          <svg viewBox="0 0 512 512" style="width:24px;height:24px;color:var(--a,#6EE7A0);display:block" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M256 76a88 88 0 1 0 0 176 88 88 0 1 0 0-176Zm0 40a48 48 0 1 1 0 96 48 48 0 1 1 0-96Z"></path><path fill="currentColor" fill-rule="evenodd" d="M256 212a112 112 0 1 0 0 224 112 112 0 1 0 0-224Zm0 40a72 72 0 1 1 0 144 72 72 0 1 1 0-144Zm0 26a28 28 0 0 1 13.5 52.5L277 380h-42l7.5-49.5A28 28 0 0 1 256 278Z"></path></svg>
+          <svg viewBox="128 60 256 392" style="width:16px;height:24px;color:var(--a,#6EE7A0);display:block" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M198 76h116a30 30 0 0 1 30 30v116a30 30 0 0 1-30 30H198a30 30 0 0 1-30-30V106a30 30 0 0 1 30-30Zm22 44h72a8 8 0 0 1 8 8v72a8 8 0 0 1-8 8h-72a8 8 0 0 1-8-8v-72a8 8 0 0 1 8-8Z"></path><path fill="currentColor" fill-rule="evenodd" d="M182 212h148a38 38 0 0 1 38 38v148a38 38 0 0 1-38 38H182a38 38 0 0 1-38-38V250a38 38 0 0 1 38-38Zm22 44h104a10 10 0 0 1 10 10v104a10 10 0 0 1-10 10H204a10 10 0 0 1-10-10V266a10 10 0 0 1 10-10Z"></path></svg>
+        </div>
+        <div style="display:flex;gap:20px;font-family:'IBM Plex Mono',monospace;font-size:10px;color:#6A7076"><span style="width:64px">64</span><span style="width:32px">32</span><span style="width:24px">24</span><span>16</span></div>
+        <p style="margin:18px 0 0;font-size:13.5px;line-height:1.6;color:#6A7076">24 px is the floor for Option A. At 16 px switch to the Cell glyph with the keyhole dropped — the ring weight is the only thing that still reads.</p>
+      </div>
+      <div style="border:1px solid rgba(242,241,238,.11);border-radius:12px;background:#0C0E11;padding:26px">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#9BA1A7;margin-bottom:18px">Misuse</div>
+        <div style="display:grid;gap:11px;font-size:13.5px;line-height:1.5;color:#9BA1A7">
+          <div style="display:flex;gap:10px"><span style="color:#FF6B57;font-family:'IBM Plex Mono',monospace">✗</span><span>No gradient. The mark is one flat colour, always.</span></div>
+          <div style="display:flex;gap:10px"><span style="color:#FF6B57;font-family:'IBM Plex Mono',monospace">✗</span><span>No glow, bevel, scanlines, or CRT curvature. Terminal-native, not cyber-cosplay.</span></div>
+          <div style="display:flex;gap:10px"><span style="color:#FF6B57;font-family:'IBM Plex Mono',monospace">✗</span><span>No shields, keys, or padlock bodies added around it.</span></div>
+          <div style="display:flex;gap:10px"><span style="color:#FF6B57;font-family:'IBM Plex Mono',monospace">✗</span><span>No recolouring per product. Accents live in labels, never in the mark.</span></div>
+          <div style="display:flex;gap:10px"><span style="color:#FF6B57;font-family:'IBM Plex Mono',monospace">✗</span><span>No redrawing the counters or nudging the keyhole. The geometry is fixed.</span></div>
+          <div style="display:flex;gap:10px"><span style="color:#6EE7A0;font-family:'IBM Plex Mono',monospace">✓</span><span>Phosphor on ink, ink on phosphor, or single-colour paper/ink. That's the whole set.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="color" style="width:min(1320px,calc(100% - 48px));margin:0 auto;padding:96px 0 0">
+    <div style="display:flex;align-items:baseline;gap:16px;border-bottom:1px solid rgba(242,241,238,.09);padding-bottom:18px">
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--a,#6EE7A0);letter-spacing:.14em;font-weight:600">02</span>
+      <h2 style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:clamp(26px,3vw,38px);font-weight:600;letter-spacing:-.045em">Colour</h2>
+    </div>
+    <div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:26px">
+      <div style="border:1px solid rgba(242,241,238,.11);border-radius:12px;background:#0C0E11;padding:28px 30px">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--a,#6EE7A0);margin-bottom:14px">The case for leaving blue</div>
+        <p style="margin:0 0 14px;font-size:15.5px;line-height:1.65;color:#9BA1A7">Blue is the default of the entire security and developer-tools category — it signals "infrastructure vendor" and nothing more specific. 8auth is a small self-hosted binary competing with two products it must be instantly distinguishable from in a search-results list, a README badge row, and a terminal.</p>
+        <p style="margin:0;font-size:15.5px;line-height:1.65;color:#9BA1A7">Phosphor green is the colour of the terminal itself — the P1 screen, the passing check, the line you were looking for. It is the one hue a developer already reads as "this worked", it holds 12.5:1 on near-black, and it survives being the only colour on the page. Deep ink carries the seriousness that blue was doing badly.</p>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:16px">
+        <div style="border-radius:12px;background:#6EE7A0;padding:22px;min-height:168px;display:flex;flex-direction:column;justify-content:space-between;color:#0E1013">
+          <div><div style="font-family:'IBM Plex Mono',monospace;font-size:15px;font-weight:600">Phosphor</div><div style="font-size:12.5px;opacity:.7;margin-top:2px">the only accent</div></div>
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:500">#6EE7A0</div>
+        </div>
+        <div style="border-radius:12px;background:#08090A;border:1px solid rgba(242,241,238,.14);padding:22px;min-height:168px;display:flex;flex-direction:column;justify-content:space-between">
+          <div><div style="font-family:'IBM Plex Mono',monospace;font-size:15px;font-weight:600">Void</div><div style="font-size:12.5px;color:#6A7076;margin-top:2px">page ground</div></div>
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#9BA1A7">#08090A</div>
+        </div>
+        <div style="border-radius:12px;background:#0C0E11;border:1px solid rgba(242,241,238,.14);padding:22px;min-height:168px;display:flex;flex-direction:column;justify-content:space-between">
+          <div><div style="font-family:'IBM Plex Mono',monospace;font-size:15px;font-weight:600">Panel</div><div style="font-size:12.5px;color:#6A7076;margin-top:2px">bounded surface</div></div>
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#9BA1A7">#0C0E11</div>
+        </div>
+        <div style="border-radius:12px;background:#F2F1EE;padding:22px;min-height:168px;display:flex;flex-direction:column;justify-content:space-between;color:#0E1013">
+          <div><div style="font-family:'IBM Plex Mono',monospace;font-size:15px;font-weight:600">Paper</div><div style="font-size:12.5px;opacity:.65;margin-top:2px">type, light mode ground</div></div>
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:500">#F2F1EE</div>
+        </div>
+      </div>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(11,1fr);margin-top:16px;border-radius:10px;overflow:hidden;border:1px solid rgba(242,241,238,.11)">
+      <div style="height:64px;background:#08090A"></div><div style="height:64px;background:#0C0E11"></div><div style="height:64px;background:#101317"></div><div style="height:64px;background:#171B20"></div><div style="height:64px;background:#2A2F35"></div><div style="height:64px;background:#4A5057"></div><div style="height:64px;background:#6A7076"></div><div style="height:64px;background:#9BA1A7"></div><div style="height:64px;background:#C9CFD4"></div><div style="height:64px;background:#E4E4E1"></div><div style="height:64px;background:#F2F1EE"></div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(7,1fr);margin-top:8px;border-radius:10px;overflow:hidden;border:1px solid rgba(242,241,238,.11)">
+      <div style="height:64px;background:#06231A"></div><div style="height:64px;background:#0A3A2A"></div><div style="height:64px;background:#0F5C42"></div><div style="height:64px;background:#14805C"></div><div style="height:64px;background:#2FB57F"></div><div style="height:64px;background:#6EE7A0"></div><div style="height:64px;background:#A6F5C6"></div>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px">
+      <div style="border:1px solid rgba(242,241,238,.11);border-radius:12px;background:#0C0E11;padding:26px">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#9BA1A7;margin-bottom:18px">Functional</div>
+        <div style="display:grid;gap:12px;font-family:'IBM Plex Mono',monospace;font-size:13px">
+          <div style="display:flex;justify-content:space-between;align-items:center"><span style="color:#6EE7A0">✓ verified</span><span style="color:#6A7076">#6EE7A0</span></div>
+          <div style="display:flex;justify-content:space-between;align-items:center"><span style="color:#FF6B57">✗ denied</span><span style="color:#6A7076">#FF6B57</span></div>
+          <div style="display:flex;justify-content:space-between;align-items:center"><span style="color:#FFD166">! warning</span><span style="color:#6A7076">#FFD166</span></div>
+          <div style="display:flex;justify-content:space-between;align-items:center"><span style="color:#6A7076">‣ narration</span><span style="color:#6A7076">#6A7076</span></div>
+        </div>
+        <p style="margin:16px 0 0;font-size:13px;line-height:1.55;color:#6A7076">Functional colours are shared by the CLI, the API docs, and the UI. Same meaning in all three.</p>
+      </div>
+      <div style="border:1px solid rgba(242,241,238,.11);border-radius:12px;background:#0C0E11;padding:26px">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#9BA1A7;margin-bottom:18px">Product wayfinding</div>
+        <div style="display:grid;gap:12px;font-family:'IBM Plex Mono',monospace;font-size:13px">
+          <div style="display:flex;justify-content:space-between"><span style="color:#6EE7A0">secrets</span><span style="color:#6A7076">phosphor (master)</span></div>
+          <div style="display:flex;justify-content:space-between"><span style="color:#A78BFA">identity</span><span style="color:#6A7076">#A78BFA</span></div>
+          <div style="display:flex;justify-content:space-between"><span style="color:#5EEAD4">access</span><span style="color:#6A7076">#5EEAD4</span></div>
+          <div style="display:flex;justify-content:space-between"><span style="color:#C9CFD4">audit</span><span style="color:#6A7076">#C9CFD4</span></div>
+        </div>
+        <p style="margin:16px 0 0;font-size:13px;line-height:1.55;color:#6A7076">The foundation product shares the master accent. Accents appear in labels and nav only — never in the mark, never as a second brand colour on a page.</p>
+      </div>
+      <div style="border:1px solid rgba(242,241,238,.11);border-radius:12px;background:#0C0E11;padding:26px">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#9BA1A7;margin-bottom:18px">Contrast, stated honestly</div>
+        <div style="display:grid;gap:11px;font-size:13px;color:#9BA1A7">
+          <div style="display:flex;justify-content:space-between;gap:10px"><span>Paper on Void</span><span style="color:#6EE7A0;font-family:'IBM Plex Mono',monospace">17.2 AAA</span></div>
+          <div style="display:flex;justify-content:space-between;gap:10px"><span>Phosphor on Void</span><span style="color:#6EE7A0;font-family:'IBM Plex Mono',monospace">12.5 AAA</span></div>
+          <div style="display:flex;justify-content:space-between;gap:10px"><span>Ink on Phosphor</span><span style="color:#6EE7A0;font-family:'IBM Plex Mono',monospace">12.0 AAA</span></div>
+          <div style="display:flex;justify-content:space-between;gap:10px"><span>#9BA1A7 on Void</span><span style="color:#6EE7A0;font-family:'IBM Plex Mono',monospace">7.3 AAA</span></div>
+          <div style="display:flex;justify-content:space-between;gap:10px"><span>#6A7076 on Void</span><span style="color:#FFD166;font-family:'IBM Plex Mono',monospace">3.7 AA-lg</span></div>
+        </div>
+        <p style="margin:16px 0 0;font-size:13px;line-height:1.55;color:#6A7076">#6A7076 is reserved for terminal narration and non-essential metadata at 13 px+ — text that repeats information already carried by a glyph, a value, or a heading. Anything a user must read to act, and every navigational or interactive label, is #9BA1A7 or brighter regardless of size.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="type" style="width:min(1320px,calc(100% - 48px));margin:0 auto;padding:96px 0 0">
+    <div style="display:flex;align-items:baseline;gap:16px;border-bottom:1px solid rgba(242,241,238,.09);padding-bottom:18px">
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--a,#6EE7A0);letter-spacing:.14em;font-weight:600">03</span>
+      <h2 style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:clamp(26px,3vw,38px);font-weight:600;letter-spacing:-.045em">Typography · two pairings</h2>
+    </div>
+    <p style="margin:24px 0 26px;max-width:840px;font-size:17px;line-height:1.6;color:#9BA1A7">Both are free, both are on Google Fonts, both are self-hostable with no licence to buy. Pick one and I'll strip the other out of the kit.</p>
+    <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px">
+      <div style="border:1px solid var(--a,#6EE7A0);border-radius:12px;background:#0C0E11;padding:30px 32px 34px">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:24px">
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600">Pairing A · IBM Plex Mono + Plex Sans</div>
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;padding:4px 8px;border-radius:4px;background:var(--a,#6EE7A0);color:#0E1013;font-weight:600">RECOMMENDED</span>
+        </div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:clamp(34px,3.8vw,52px);font-weight:600;line-height:.98;letter-spacing:-.05em">Secrets,<br>beside the app.</div>
+        <p style="margin:22px 0 0;font-size:15.5px;line-height:1.65;color:#9BA1A7;max-width:440px">Plex Sans handles running text like this — 450 for body, 600 for emphasis. One superfamily means the headline, the UI label, and the code sample are visibly the same voice.</p>
+        <div style="margin-top:22px;padding:16px 18px;background:#08090A;border-radius:8px;font-family:'IBM Plex Mono',monospace;font-size:13px;color:#C9CFD4"><span style="color:var(--a,#6EE7A0)">$</span> 8sm run --env production -- ./app</div>
+        <p style="margin:20px 0 0;font-size:13.5px;line-height:1.6;color:#6A7076">Why: IBM Plex was commissioned for a company that made terminals. It carries technical authority without irony, its mono is the display face, and the pairing is unmistakably not Inter.</p>
+      </div>
+      <div style="border:1px solid rgba(242,241,238,.11);border-radius:12px;background:#0C0E11;padding:30px 32px 34px">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:24px">
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600">Pairing B · Space Grotesk + JetBrains Mono</div>
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;padding:4px 8px;border-radius:4px;border:1px solid rgba(242,241,238,.2);color:#9BA1A7;font-weight:600">ALTERNATIVE</span>
+        </div>
+        <div style="font-family:'Space Grotesk',sans-serif;font-size:clamp(36px,4vw,56px);font-weight:700;line-height:.98;letter-spacing:-.045em">Secrets,<br>beside the app.</div>
+        <p style="margin:22px 0 0;font-family:'Space Grotesk',sans-serif;font-size:16px;line-height:1.6;color:#9BA1A7;max-width:440px">Space Grotesk sets both headline and body. Warmer and more designed; its quirks (that single-storey a, the tight g) give the brand more personality and slightly less gravity.</p>
+        <div style="margin-top:22px;padding:16px 18px;background:#08090A;border-radius:8px;font-family:'JetBrains Mono',monospace;font-size:13px;color:#C9CFD4"><span style="color:var(--a,#6EE7A0)">$</span> 8sm run --env production -- ./app</div>
+        <p style="margin:20px 0 0;font-size:13.5px;line-height:1.6;color:#6A7076">Why not: two unrelated families to keep in sync, and Space Grotesk is now common enough in developer marketing to read as a trend rather than a decision.</p>
+      </div>
+    </div>
+
+    <div style="border:1px solid rgba(242,241,238,.11);border-radius:12px;background:#0C0E11;margin-top:16px;overflow:hidden">
+      <div style="display:grid;grid-template-columns:150px 1fr 190px;gap:24px;padding:14px 26px;background:#101317;border-bottom:1px solid rgba(242,241,238,.08);font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#9BA1A7"><span>Role</span><span>Specimen</span><span style="text-align:right">Spec</span></div>
+      <div style="display:grid;grid-template-columns:150px 1fr 190px;gap:24px;padding:20px 26px;border-bottom:1px solid rgba(242,241,238,.06);align-items:baseline"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#6A7076">Display</span><span style="font-family:'IBM Plex Mono',monospace;font-size:46px;font-weight:600;letter-spacing:-.055em;line-height:1">Trust, kept narrow.</span><span style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:#9BA1A7;text-align:right">Mono 600 · -.055em</span></div>
+      <div style="display:grid;grid-template-columns:150px 1fr 190px;gap:24px;padding:20px 26px;border-bottom:1px solid rgba(242,241,238,.06);align-items:baseline"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#6A7076">Heading</span><span style="font-family:'IBM Plex Mono',monospace;font-size:28px;font-weight:600;letter-spacing:-.04em">What it will not do</span><span style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:#9BA1A7;text-align:right">Mono 600 · -.04em</span></div>
+      <div style="display:grid;grid-template-columns:150px 1fr 190px;gap:24px;padding:20px 26px;border-bottom:1px solid rgba(242,241,238,.06);align-items:baseline"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#6A7076">Body</span><span style="font-size:16px;line-height:1.6;color:#C9CFD4">Values are read from stdin so they never enter shell history.</span><span style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:#9BA1A7;text-align:right">Sans 450 · 16/26</span></div>
+      <div style="display:grid;grid-template-columns:150px 1fr 190px;gap:24px;padding:20px 26px;border-bottom:1px solid rgba(242,241,238,.06);align-items:baseline"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#6A7076">Label</span><span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--a,#6EE7A0);font-weight:600">External checkpoint retained</span><span style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:#9BA1A7;text-align:right">Mono 600 · .12em · caps</span></div>
+      <div style="display:grid;grid-template-columns:150px 1fr 190px;gap:24px;padding:20px 26px;align-items:baseline"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#6A7076">Code</span><span style="font-family:'IBM Plex Mono',monospace;font-size:13.5px;color:#C9CFD4">8sm get DATABASE_URL --version 4</span><span style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:#9BA1A7;text-align:right">Mono 400 · 13.5/26</span></div>
+    </div>
+  </section>
+
+  <section id="cli" style="width:min(1320px,calc(100% - 48px));margin:0 auto;padding:96px 0 0">
+    <div style="display:flex;align-items:baseline;gap:16px;border-bottom:1px solid rgba(242,241,238,.09);padding-bottom:18px">
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--a,#6EE7A0);letter-spacing:.14em;font-weight:600">04</span>
+      <h2 style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:clamp(26px,3vw,38px);font-weight:600;letter-spacing:-.045em">The CLI is the primary brand surface</h2>
+    </div>
+    <p style="margin:24px 0 26px;max-width:840px;font-size:17px;line-height:1.6;color:#9BA1A7">More people will judge 8auth by <code style="font-family:'IBM Plex Mono',monospace;color:var(--a,#6EE7A0)">8sm --help</code> than by any page. Output is designed, versioned, and reviewed like UI.</p>
+    <div style="display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:16px">
+      <div style="border:1px solid rgba(242,241,238,.11);border-radius:12px;background:#08090A;padding:28px 30px;font-family:'IBM Plex Mono',monospace;font-size:13.5px;line-height:2">
+        <div style="color:#6A7076;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:18px">Reference output</div>
+        <div><span style="color:var(--a,#6EE7A0)">$</span> 8sm rotate STRIPE_API_KEY --stage</div>
+        <div><span style="color:#6EE7A0">✓</span> <span style="color:#C9CFD4">version 5 staged</span> <span style="color:#6A7076">· not yet served</span></div>
+        <div><span style="color:#FFD166">!</span> <span style="color:#C9CFD4">4 workloads still reading version 4</span></div>
+        <div><span style="color:#6A7076">‣ promote with</span> <span style="color:#C9CFD4">8sm promote STRIPE_API_KEY 5</span></div>
+        <div style="height:14px"></div>
+        <div><span style="color:var(--a,#6EE7A0)">$</span> 8sm get STRIPE_API_KEY</div>
+        <div><span style="color:#C9CFD4">STRIPE_API_KEY</span> <span style="color:#6A7076">=</span> <span style="color:#6A7076;letter-spacing:.14em">••••••••••••</span> <span style="color:#6A7076">(use --reveal)</span></div>
+        <div style="height:14px"></div>
+        <div><span style="color:var(--a,#6EE7A0)">$</span> 8sm get PAYMENTS_KEY</div>
+        <div><span style="color:#FF6B57">✗ denied</span> <span style="color:#C9CFD4">policy <span style="color:#6A7076">read:payments/*</span> does not match</span></div>
+        <div><span style="color:#6A7076">‣ exit 77</span></div>
+      </div>
+      <div style="display:grid;gap:16px">
+        <div style="border:1px solid rgba(242,241,238,.11);border-radius:12px;background:#0C0E11;padding:24px 26px">
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#9BA1A7;margin-bottom:16px">Glyph set — four, no more</div>
+          <div style="display:grid;gap:10px;font-family:'IBM Plex Mono',monospace;font-size:13px">
+            <div><span style="color:#6EE7A0;display:inline-block;width:26px">✓</span><span style="color:#C9CFD4">completed and verifiable</span></div>
+            <div><span style="color:#FF6B57;display:inline-block;width:26px">✗</span><span style="color:#C9CFD4">refused, with the reason</span></div>
+            <div><span style="color:#FFD166;display:inline-block;width:26px">!</span><span style="color:#C9CFD4">true but needs your attention</span></div>
+            <div><span style="color:#6A7076;display:inline-block;width:26px">‣</span><span style="color:#C9CFD4">narration and next step</span></div>
+          </div>
+        </div>
+        <div style="border:1px solid rgba(242,241,238,.11);border-radius:12px;background:#0C0E11;padding:24px 26px">
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#9BA1A7;margin-bottom:16px">Rules</div>
+          <div style="display:grid;gap:10px;font-size:13.5px;line-height:1.5;color:#9BA1A7">
+            <div style="display:flex;gap:10px"><span style="color:#6EE7A0;font-family:'IBM Plex Mono',monospace">✓</span><span>Secret values are masked by default; revealing takes an explicit flag.</span></div>
+            <div style="display:flex;gap:10px"><span style="color:#6EE7A0;font-family:'IBM Plex Mono',monospace">✓</span><span>Every refusal names the policy or condition that refused it.</span></div>
+            <div style="display:flex;gap:10px"><span style="color:#6EE7A0;font-family:'IBM Plex Mono',monospace">✓</span><span>Distinct exit codes, documented in <code style="font-family:'IBM Plex Mono',monospace">--help</code>; <code style="font-family:'IBM Plex Mono',monospace">--json</code> on every read command.</span></div>
+            <div style="display:flex;gap:10px"><span style="color:#6EE7A0;font-family:'IBM Plex Mono',monospace">✓</span><span>Colour degrades to glyphs when not a TTY or <code style="font-family:'IBM Plex Mono',monospace">NO_COLOR</code> is set.</span></div>
+            <div style="display:flex;gap:10px"><span style="color:#FF6B57;font-family:'IBM Plex Mono',monospace">✗</span><span>No ASCII-art banner, no spinner over 2 s without a message, no emoji.</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="icons" style="width:min(1320px,calc(100% - 48px));margin:0 auto;padding:96px 0 0">
+    <div style="display:flex;align-items:baseline;gap:16px;border-bottom:1px solid rgba(242,241,238,.09);padding-bottom:18px">
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--a,#6EE7A0);letter-spacing:.14em;font-weight:600">05</span>
+      <h2 style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:clamp(26px,3vw,38px);font-weight:600;letter-spacing:-.045em">Iconography</h2>
+    </div>
+    <p style="margin:24px 0 26px;max-width:840px;font-size:17px;line-height:1.6;color:#9BA1A7">24 px grid, 1.75 stroke, round caps and joins, no fills. Every icon names a system object or an action — none decorate empty space.</p>
+    <div style="display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:1px;background:rgba(242,241,238,.09);border:1px solid rgba(242,241,238,.09)">
+      <div style="background:#0A0C0E;padding:24px 12px;display:grid;gap:12px;justify-items:center"><svg viewBox="0 0 24 24" style="width:26px;height:26px;stroke:var(--a,#6EE7A0);fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round"><rect x="4" y="10" width="16" height="11" rx="2.5"></rect><path d="M8 10V7a4 4 0 0 1 8 0v3"></path><path d="M12 14.5v2.5"></path></svg><span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#6A7076">secret</span></div>
+      <div style="background:#0A0C0E;padding:24px 12px;display:grid;gap:12px;justify-items:center"><svg viewBox="0 0 24 24" style="width:26px;height:26px;stroke:var(--a,#6EE7A0);fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round"><path d="M4 7h7l2 2h7v10H4z"></path><path d="M4 7V5h5"></path></svg><span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#6A7076">project</span></div>
+      <div style="background:#0A0C0E;padding:24px 12px;display:grid;gap:12px;justify-items:center"><svg viewBox="0 0 24 24" style="width:26px;height:26px;stroke:var(--a,#6EE7A0);fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round"><path d="M4 6h16M4 12h16M4 18h10"></path><circle cx="18" cy="18" r="2.5"></circle></svg><span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#6A7076">environment</span></div>
+      <div style="background:#0A0C0E;padding:24px 12px;display:grid;gap:12px;justify-items:center"><svg viewBox="0 0 24 24" style="width:26px;height:26px;stroke:var(--a,#6EE7A0);fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round"><path d="M4 8h6l2-3 2 3h6"></path><path d="M20 8v11H4V8"></path><path d="M9 13h6"></path></svg><span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#6A7076">version</span></div>
+      <div style="background:#0A0C0E;padding:24px 12px;display:grid;gap:12px;justify-items:center"><svg viewBox="0 0 24 24" style="width:26px;height:26px;stroke:var(--a,#6EE7A0);fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round"><path d="M20 12a8 8 0 1 1-2.5-5.8"></path><path d="M20 4v4h-4"></path></svg><span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#6A7076">rotate</span></div>
+      <div style="background:#0A0C0E;padding:24px 12px;display:grid;gap:12px;justify-items:center"><svg viewBox="0 0 24 24" style="width:26px;height:26px;stroke:var(--a,#6EE7A0);fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round"><path d="M12 3v11"></path><path d="M8 10l4 4 4-4"></path><path d="M4 17v3h16v-3"></path></svg><span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#6A7076">inject</span></div>
+      <div style="background:#0A0C0E;padding:24px 12px;display:grid;gap:12px;justify-items:center"><svg viewBox="0 0 24 24" style="width:26px;height:26px;stroke:var(--a,#6EE7A0);fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round"><circle cx="12" cy="8" r="3.5"></circle><path d="M5 21a7 7 0 0 1 14 0"></path></svg><span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#6A7076">identity</span></div>
+      <div style="background:#0A0C0E;padding:24px 12px;display:grid;gap:12px;justify-items:center"><svg viewBox="0 0 24 24" style="width:26px;height:26px;stroke:var(--a,#6EE7A0);fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round"><path d="M12 3l7 3.5V12c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6.5z"></path><path d="M9 12l2.2 2.2L15.5 10"></path></svg><span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#6A7076">policy</span></div>
+      <div style="background:#0A0C0E;padding:24px 12px;display:grid;gap:12px;justify-items:center"><svg viewBox="0 0 24 24" style="width:26px;height:26px;stroke:var(--a,#6EE7A0);fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round"><path d="M5 4h14v16H5z"></path><path d="M8.5 9h7M8.5 13h7M8.5 17h4"></path></svg><span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#6A7076">audit</span></div>
+      <div style="background:#0A0C0E;padding:24px 12px;display:grid;gap:12px;justify-items:center"><svg viewBox="0 0 24 24" style="width:26px;height:26px;stroke:var(--a,#6EE7A0);fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round"><circle cx="12" cy="12" r="7.5"></circle><path d="M12 8.5v3.5l2.5 2"></path></svg><span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#6A7076">checkpoint</span></div>
+      <div style="background:#0A0C0E;padding:24px 12px;display:grid;gap:12px;justify-items:center"><svg viewBox="0 0 24 24" style="width:26px;height:26px;stroke:var(--a,#6EE7A0);fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round"><circle cx="7" cy="7" r="2.5"></circle><circle cx="17" cy="17" r="2.5"></circle><path d="M9.5 7h5a3 3 0 0 1 3 3v4.5M14.5 17h-5a3 3 0 0 1-3-3V9.5"></path></svg><span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#6A7076">adapter</span></div>
+      <div style="background:#0A0C0E;padding:24px 12px;display:grid;gap:12px;justify-items:center"><svg viewBox="0 0 24 24" style="width:26px;height:26px;stroke:var(--a,#6EE7A0);fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round"><rect x="3.5" y="5" width="17" height="5" rx="1.5"></rect><path d="M5.5 10v9h13v-9"></path><path d="M10 14h4"></path></svg><span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#6A7076">backup</span></div>
+    </div>
+  </section>
+
+  <section id="arch" style="width:min(1320px,calc(100% - 48px));margin:0 auto;padding:96px 0 0">
+    <div style="display:flex;align-items:baseline;gap:16px;border-bottom:1px solid rgba(242,241,238,.09);padding-bottom:18px">
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--a,#6EE7A0);letter-spacing:.14em;font-weight:600">06</span>
+      <h2 style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:clamp(26px,3vw,38px);font-weight:600;letter-spacing:-.045em">Architecture &amp; naming</h2>
+    </div>
+    <p style="margin:24px 0 26px;max-width:840px;font-size:17px;line-height:1.6;color:#9BA1A7">Endorsed products, one mark, plain-language descriptors — carried forward from v0.1 with the binary names corrected. The path-segment lockup does the endorsing.</p>
+    <div style="border:1px solid rgba(242,241,238,.11);border-radius:12px;overflow:hidden;background:#0C0E11">
+      <div style="display:flex;align-items:center;gap:22px;padding:28px 30px;background:#101317;border-bottom:1px solid rgba(242,241,238,.08);flex-wrap:wrap">
+        <svg viewBox="0 0 512 512" style="width:52px;height:52px;color:var(--a,#6EE7A0);display:block;flex:0 0 auto" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M256 76a88 88 0 1 0 0 176 88 88 0 1 0 0-176Zm0 40a48 48 0 1 1 0 96 48 48 0 1 1 0-96Z"></path><path fill="currentColor" fill-rule="evenodd" d="M256 212a112 112 0 1 0 0 224 112 112 0 1 0 0-224Zm0 40a72 72 0 1 1 0 144 72 72 0 1 1 0-144Zm0 26a28 28 0 0 1 13.5 52.5L277 380h-42l7.5-49.5A28 28 0 0 1 256 278Z"></path></svg>
+        <div style="flex:1 1 320px"><div style="font-family:'IBM Plex Mono',monospace;font-size:26px;font-weight:600;letter-spacing:-.04em">8auth</div><p style="margin:4px 0 0;font-size:15px;color:#9BA1A7">Focused security infrastructure with narrow capabilities and verifiable behaviour.</p></div>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.12em;padding:6px 10px;border:1px solid rgba(242,241,238,.2);border-radius:999px;color:#9BA1A7">MASTER BRAND</span>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:rgba(242,241,238,.08)">
+        <div style="background:#0C0E11;padding:26px;border-left:2px solid #6EE7A0"><div style="font-family:'IBM Plex Mono',monospace;font-size:17px;font-weight:600;letter-spacing:-.03em">8auth<span style="color:#6A7076;font-weight:400"> / </span><span style="color:#6EE7A0">secrets</span></div><p style="margin:12px 0 16px;font-size:14px;line-height:1.55;color:#9BA1A7">Secret and parameter storage, versioning, injection, import and export, thin adapters.</p><span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;color:#6EE7A0">FOUNDATION · IN PROGRESS</span></div>
+        <div style="background:#0C0E11;padding:26px;border-left:2px solid #A78BFA"><div style="font-family:'IBM Plex Mono',monospace;font-size:17px;font-weight:600;letter-spacing:-.03em">8auth<span style="color:#6A7076;font-weight:400"> / </span><span style="color:#A78BFA">identity</span></div><p style="margin:12px 0 16px;font-size:14px;line-height:1.55;color:#9BA1A7">Workload and machine identity, enrolment, signed credentials, offline-verifiable tokens.</p><span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;color:#6A7076">DIRECTION</span></div>
+        <div style="background:#0C0E11;padding:26px;border-left:2px solid #5EEAD4"><div style="font-family:'IBM Plex Mono',monospace;font-size:17px;font-weight:600;letter-spacing:-.03em">8auth<span style="color:#6A7076;font-weight:400"> / </span><span style="color:#5EEAD4">access</span></div><p style="margin:12px 0 16px;font-size:14px;line-height:1.55;color:#9BA1A7">Authorisation policy, recursive deny, scoped grants, consistent response filtering.</p><span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;color:#6A7076">DIRECTION</span></div>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:rgba(242,241,238,.08);border-top:1px solid rgba(242,241,238,.08)">
+        <div style="background:#0C0E11;padding:22px 26px"><div style="font-family:'IBM Plex Mono',monospace;font-size:14px;color:#F2F1EE">8sm</div><p style="margin:8px 0 0;font-size:13.5px;color:#9BA1A7">The CLI. The primary interface and the name developers will type and say.</p></div>
+        <div style="background:#0C0E11;padding:22px 26px"><div style="font-family:'IBM Plex Mono',monospace;font-size:14px;color:#F2F1EE">8smd</div><p style="margin:8px 0 0;font-size:13.5px;color:#9BA1A7">The server daemon. Named by convention, never marketed as a sub-brand.</p></div>
+        <div style="background:#0C0E11;padding:22px 26px"><div style="font-family:'IBM Plex Mono',monospace;font-size:14px;color:#F2F1EE">8sm-agent</div><p style="margin:8px 0 0;font-size:13.5px;color:#9BA1A7">The optional local agent. Prefixed so its relationship to the CLI is obvious in a process list.</p></div>
+      </div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px">
+      <div style="border:1px solid rgba(242,241,238,.11);border-radius:12px;background:#0C0E11;padding:24px 26px"><div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--a,#6EE7A0);margin-bottom:12px">Rule 01</div><h3 style="margin:0 0 10px;font-family:'IBM Plex Mono',monospace;font-size:16px;font-weight:600;letter-spacing:-.025em">The master name never drops</h3><p style="margin:0;font-size:14px;line-height:1.6;color:#9BA1A7">Nothing ships as "Secrets" alone — not in the repo, the package name, the docs title, or the announcement.</p></div>
+      <div style="border:1px solid rgba(242,241,238,.11);border-radius:12px;background:#0C0E11;padding:24px 26px"><div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--a,#6EE7A0);margin-bottom:12px">Rule 02</div><h3 style="margin:0 0 10px;font-family:'IBM Plex Mono',monospace;font-size:16px;font-weight:600;letter-spacing:-.025em">Lowercase, no space, always</h3><p style="margin:0;font-size:14px;line-height:1.6;color:#9BA1A7"><code style="font-family:'IBM Plex Mono',monospace;color:#F2F1EE">8auth</code> and <code style="font-family:'IBM Plex Mono',monospace;color:#F2F1EE">8sm</code>. Never 8Auth, EightAuth, 8AUTH, or SMLite.</p></div>
+      <div style="border:1px solid rgba(242,241,238,.11);border-radius:12px;background:#0C0E11;padding:24px 26px"><div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--a,#6EE7A0);margin-bottom:12px">Rule 03</div><h3 style="margin:0 0 10px;font-family:'IBM Plex Mono',monospace;font-size:16px;font-weight:600;letter-spacing:-.025em">One mark, no proliferation</h3><p style="margin:0;font-size:14px;line-height:1.6;color:#9BA1A7">Products differentiate through the descriptor, an accent rule, and nav — never a second symbol.</p></div>
+    </div>
+  </section>
+
+  <section id="voice" style="width:min(1320px,calc(100% - 48px));margin:0 auto;padding:96px 0 0">
+    <div style="display:flex;align-items:baseline;gap:16px;border-bottom:1px solid rgba(242,241,238,.09);padding-bottom:18px">
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--a,#6EE7A0);letter-spacing:.14em;font-weight:600">07</span>
+      <h2 style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:clamp(26px,3vw,38px);font-weight:600;letter-spacing:-.045em">Voice &amp; claims</h2>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:26px">
+      <div style="border:1px solid rgba(242,241,238,.11);border-radius:12px;background:#0C0E11;padding:26px"><div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#9BA1A7;margin-bottom:14px">Master line</div><div style="font-family:'IBM Plex Mono',monospace;font-size:22px;font-weight:600;letter-spacing:-.04em">Trust, kept narrow.</div><p style="margin:12px 0 0;font-size:14px;line-height:1.6;color:#9BA1A7">Scope as a virtue. Works across the whole family without promising a platform.</p></div>
+      <div style="border:1px solid rgba(242,241,238,.11);border-radius:12px;background:#0C0E11;padding:26px"><div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#9BA1A7;margin-bottom:14px">Product line</div><div style="font-family:'IBM Plex Mono',monospace;font-size:22px;font-weight:600;letter-spacing:-.04em">Secrets, beside the app.</div><p style="margin:12px 0 0;font-size:14px;line-height:1.6;color:#9BA1A7">States the architecture in four words and separates 8auth from cluster-first products.</p></div>
+      <div style="border:1px solid rgba(242,241,238,.11);border-radius:12px;background:#0C0E11;padding:26px"><div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#9BA1A7;margin-bottom:14px">Credibility line</div><div style="font-family:'IBM Plex Mono',monospace;font-size:22px;font-weight:600;letter-spacing:-.04em">Evidence over assurances.</div><p style="margin:12px 0 0;font-size:14px;line-height:1.6;color:#9BA1A7">For benchmarks, audit, security review, and the published-rejection posture.</p></div>
+    </div>
+    <div style="border:1px solid rgba(242,241,238,.11);border-radius:12px;background:#0C0E11;margin-top:16px;overflow:hidden">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(242,241,238,.08);padding:14px 0 0"></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:14px 26px;background:#101317;border-bottom:1px solid rgba(242,241,238,.08);font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase"><span style="color:#FF6B57">Never claim</span><span style="color:#6EE7A0">Permitted framing</span></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:18px 26px;border-bottom:1px solid rgba(242,241,238,.06);font-size:14.5px;line-height:1.55"><span style="color:#C9CFD4">"Full Vault / OpenBao compatibility"</span><span style="color:#9BA1A7">"Vault KV v2 client compatibility" — once that adapter is implemented and tested.</span></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:18px 26px;border-bottom:1px solid rgba(242,241,238,.06);font-size:14.5px;line-height:1.55"><span style="color:#C9CFD4">"Tamper-proof" · "immutable audit log"</span><span style="color:#9BA1A7">"Tamper-evident against a retained external checkpoint."</span></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:18px 26px;border-bottom:1px solid rgba(242,241,238,.06);font-size:14.5px;line-height:1.55"><span style="color:#C9CFD4">"Plaintext never exists in memory"</span><span style="color:#9BA1A7">Describe bounded handling, redaction, zeroisation, and process hardening precisely.</span></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:18px 26px;border-bottom:1px solid rgba(242,241,238,.06);font-size:14.5px;line-height:1.55"><span style="color:#C9CFD4">"Uses a third of the memory" as a category truth</span><span style="color:#9BA1A7">An engineering budget, with the benchmark conditions published beside it.</span></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:18px 26px;font-size:14.5px;line-height:1.55"><span style="color:#C9CFD4">Present tense before implementation</span><span style="color:#9BA1A7">"Designed to", "gated at", "the project targets" — until there is release evidence.</span></div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px">
+      <div style="border-left:2px solid #6EE7A0;background:#0C0E11;padding:20px 24px;border-radius:0 10px 10px 0"><div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#6EE7A0;margin-bottom:10px">Write this</div><p style="margin:0;font-size:16.5px;line-height:1.5;color:#F2F1EE">Runs beside the application. No cluster, no database, no remote execution plane.</p></div>
+      <div style="border-left:2px solid #FF6B57;background:#0C0E11;padding:20px 24px;border-radius:0 10px 10px 0"><div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#FF6B57;margin-bottom:10px">Not this</div><p style="margin:0;font-size:16.5px;line-height:1.5;color:#9BA1A7">The ultimate zero-trust platform that makes your infrastructure unhackable.</p></div>
+    </div>
+  </section>
+
+  <section id="tokens" style="width:min(1320px,calc(100% - 48px));margin:0 auto;padding:96px 0 0">
+    <div style="display:flex;align-items:baseline;gap:16px;border-bottom:1px solid rgba(242,241,238,.09);padding-bottom:18px">
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--a,#6EE7A0);letter-spacing:.14em;font-weight:600">08</span>
+      <h2 style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:clamp(26px,3vw,38px);font-weight:600;letter-spacing:-.045em">Tokens &amp; applications</h2>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:26px">
+      <div style="border:1px solid rgba(242,241,238,.11);border-radius:12px;background:#08090A;padding:24px 26px;overflow:auto">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#9BA1A7;margin-bottom:16px">assets/8auth-tokens.css</div>
+        <pre style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:12px;line-height:1.85;color:#C9CFD4">:root {
+  <span style="color:#6EE7A0">--8-void</span>: #08090A;
+  <span style="color:#6EE7A0">--8-panel</span>: #0C0E11;
+  <span style="color:#6EE7A0">--8-raised</span>: #101317;
+  <span style="color:#6EE7A0">--8-line</span>: rgb(242 241 238 / .09);
+  <span style="color:#6EE7A0">--8-paper</span>: #F2F1EE;
+  <span style="color:#6EE7A0">--8-text-2</span>: #C9CFD4;
+  <span style="color:#6EE7A0">--8-muted</span>: #9BA1A7;
+  <span style="color:#6EE7A0">--8-dim</span>: #6A7076;
+  <span style="color:#6EE7A0">--8-phosphor</span>: #6EE7A0;
+  <span style="color:#6EE7A0">--8-phosphor-hi</span>: #A6F5C6;
+  <span style="color:#6EE7A0">--8-phosphor-lo</span>: #14805C;
+  <span style="color:#6EE7A0">--8-verified</span>: #6EE7A0 /* = accent */;
+  <span style="color:#6EE7A0">--8-denied</span>: #FF6B57;
+  <span style="color:#6EE7A0">--8-warning</span>: #FFD166;
+  <span style="color:#6EE7A0">--8-r-sm</span>: 6px;
+  <span style="color:#6EE7A0">--8-r-md</span>: 10px;
+  <span style="color:#6EE7A0">--8-r-lg</span>: 12px;
+  <span style="color:#6EE7A0">--8-mono</span>: "IBM Plex Mono", monospace;
+  <span style="color:#6EE7A0">--8-sans</span>: "IBM Plex Sans", system-ui;
+}</pre>
+      </div>
+      <div style="display:grid;gap:16px;align-content:start">
+        <div style="border:1px solid rgba(242,241,238,.11);border-radius:12px;background:#0C0E11;padding:24px 26px">
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#9BA1A7;margin-bottom:18px">GitHub social card · 1280 × 640</div>
+          <div style="aspect-ratio:2/1;background:#08090A;border:1px solid rgba(242,241,238,.1);border-radius:8px;padding:9%;display:flex;flex-direction:column;justify-content:space-between">
+            <div style="display:flex;align-items:center;gap:10px">
+              <svg viewBox="0 0 512 512" style="width:26px;height:26px;color:var(--a,#6EE7A0);display:block" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M256 76a88 88 0 1 0 0 176 88 88 0 1 0 0-176Zm0 40a48 48 0 1 1 0 96 48 48 0 1 1 0-96Z"></path><path fill="currentColor" fill-rule="evenodd" d="M256 212a112 112 0 1 0 0 224 112 112 0 1 0 0-224Zm0 40a72 72 0 1 1 0 144 72 72 0 1 1 0-144Zm0 26a28 28 0 0 1 13.5 52.5L277 380h-42l7.5-49.5A28 28 0 0 1 256 278Z"></path></svg>
+              <span style="font-family:'IBM Plex Mono',monospace;font-size:15px;font-weight:600">8auth<span style="color:#6A7076;font-weight:400"> / secrets</span></span>
+            </div>
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:clamp(18px,2.4vw,30px);font-weight:600;letter-spacing:-.04em;line-height:1.05">Secrets,<br>beside the app.</div>
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:#6A7076;display:flex;gap:14px;flex-wrap:wrap"><span style="color:var(--a,#6EE7A0)">MIT</span><span>Rust</span><span>8 MiB binary</span><span>no remote execution</span></div>
+          </div>
+        </div>
+        <div style="border:1px solid rgba(242,241,238,.11);border-radius:12px;background:#0C0E11;padding:24px 26px">
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#9BA1A7;margin-bottom:18px">README header</div>
+          <div style="background:#08090A;border:1px solid rgba(242,241,238,.1);border-radius:8px;padding:24px">
+            <div style="display:flex;align-items:center;gap:11px;margin-bottom:14px">
+              <svg viewBox="0 0 512 512" style="width:30px;height:30px;color:var(--a,#6EE7A0);display:block" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M256 76a88 88 0 1 0 0 176 88 88 0 1 0 0-176Zm0 40a48 48 0 1 1 0 96 48 48 0 1 1 0-96Z"></path><path fill="currentColor" fill-rule="evenodd" d="M256 212a112 112 0 1 0 0 224 112 112 0 1 0 0-224Zm0 40a72 72 0 1 1 0 144 72 72 0 1 1 0-144Zm0 26a28 28 0 0 1 13.5 52.5L277 380h-42l7.5-49.5A28 28 0 0 1 256 278Z"></path></svg>
+              <span style="font-family:'IBM Plex Mono',monospace;font-size:19px;font-weight:600;letter-spacing:-.03em">8auth / secrets</span>
+            </div>
+            <p style="margin:0 0 14px;font-size:14px;color:#9BA1A7;line-height:1.55">Secrets, beside the app. One small signed binary, no cluster, no remote command execution.</p>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;font-family:'IBM Plex Mono',monospace;font-size:10px">
+              <span style="padding:4px 8px;border-radius:4px;background:var(--a,#6EE7A0);color:#0E1013;font-weight:600">MIT</span>
+              <span style="padding:4px 8px;border-radius:4px;border:1px solid rgba(242,241,238,.16);color:#9BA1A7">build passing</span>
+              <span style="padding:4px 8px;border-radius:4px;border:1px solid rgba(242,241,238,.16);color:#9BA1A7">RSS gate ✓</span>
+              <span style="padding:4px 8px;border-radius:4px;border:1px solid rgba(242,241,238,.16);color:#9BA1A7">pre-1.0</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer style="width:min(1320px,calc(100% - 48px));margin:88px auto 0;border-top:1px solid rgba(242,241,238,.09);padding:36px 0 72px;display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:12.5px;line-height:1.8;color:#6A7076">
+      <div style="color:#F2F1EE;font-weight:500"><span style="color:var(--a,#6EE7A0)">8</span>auth brand system v1.0</div>
+      <div>Trust, kept narrow.</div>
+    </div>
+    <p style="margin:0;max-width:660px;font-size:12.5px;line-height:1.7;color:#6A7076">Open decisions for you: which mark option is primary, which type pairing survives, and whether the phosphor-green accent clears internal review. Everything else in this document is specified and buildable as drawn. Product and binary names still need repository, package, domain, and trademark clearance.</p>
+  </footer>
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;accent&quot;:{&quot;editor&quot;:&quot;color&quot;,&quot;default&quot;:&quot;#6EE7A0&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;options&quot;:[&quot;#6EE7A0&quot;,&quot;#FFA630&quot;,&quot;#0F66F5&quot;,&quot;#F2F1EE&quot;],&quot;section&quot;:&quot;Brand&quot;}}">
+class Component extends DCLogic {
+  rootRef = React.createRef();
+  apply() {
+    const n = this.rootRef.current;
+    if (n) n.style.setProperty("--a", this.props.accent ?? "#6EE7A0");
+  }
+  componentDidMount() { this.apply(); }
+  componentDidUpdate() { this.apply(); }
+  renderVals() {
+    return { rootRef: this.rootRef };
+  }
+}
+</script>
+</body>
+</html>
