@@ -32,6 +32,6 @@ Links between pages are relative and name the file, so the site also works when 
 - **Ground** is near-black `#08090A`, with panels in `#0C0E11`.
 - **One accent**, phosphor green `#6EE7A0`. No second brand colour and no gradients.
 - **Type** is IBM Plex Mono for headings, labels and code, and IBM Plex Sans for running text.
-- **Mark**: four circles with one ring weight, and a small solid 8 in the lower ring as the key. Under 24 px, as in the favicon, a short line stands in for the small 8. The lower ring is never empty. The cell glyph is for next to monospace type.
+- **Mark**: four circles with one ring weight, and a small solid 8 in the lower ring as the key. Under 24 px a short line stands in for the small 8, so the lower ring is never empty. The favicon is the mark in ink on a phosphor tile. The cell glyph is for next to monospace type.
 - **Wordmark**: the 8 is always typeset. It's all paper beside the mark, and it has a green 8 when the mark isn't there.
 - **Quiet text** is `#9BA1A7` or brighter. `#6A7076` is for lines and borders only.
