@@ -59,8 +59,8 @@
   <div class="term">
     <header><b>Planned interface</b><span>none of this runs yet</span></header>
     <ol>
-      <li><code>8smd <span class="flag">--dev</span></code><span>starts a local test server and prints its certificate pin</span></li>
-      <li><code>8sm login <span class="flag">--pin</span> sha256:&lt;pin&gt;</code><span>trusts that server and starts a session</span></li>
+      <li><code>8smd <span class="flag">--dev</span></code><span>starts a test server that only this machine can reach</span></li>
+      <li><code>8sm login</code><span>signs you in to the server on this machine</span></li>
       <li><code>8sm import .env <span class="flag">--project</span> payments <span class="flag">--environment</span> dev</code><span>stores each line of the file as a versioned value</span></li>
       <li><code>8sm run <span class="flag">--project</span> payments <span class="flag">--environment</span> dev -- ./payments-api</code><span>starts your app with the values it needs</span></li>
       <li class="cursor"><code></code></li>

@@ -43,12 +43,13 @@
   <p>There's no release, so there's no install command here. If a site offers you one, it isn't ours. The first release is planned for Linux on x86-64.</p>
 
   <h2 id="server">2 · Start a server and log in</h2>
-  <p><code><span class="flag">--dev</span></code> will start one server on your own machine with a throw-away certificate. It'll print a pin for that certificate, and you pass the pin to <code>8sm login</code>. There won't be a flag that skips the certificate check.</p>
+  <p><code><span class="flag">--dev</span></code> will start a test server that listens on a local socket only, so nothing outside your machine can reach it. It needs no certificate.</p>
+  <p>A server on another machine does need one. If its certificate isn't a public one, you'll give that certificate to <code>8sm</code>, and it will trust exactly that one and no other. There won't be a way to skip the check.</p>
   <div class="term">
     <header><b>Planned interface</b><span>what we plan to build, not a recording</span></header>
     <ol>
-      <li><code>8smd <span class="flag">--dev</span></code><span>starts a local test server and prints its certificate pin</span></li>
-      <li><code>8sm login <span class="flag">--pin</span> sha256:&lt;pin&gt;</code><span>trusts that server and starts a session</span></li>
+      <li><code>8smd <span class="flag">--dev</span></code><span>starts a test server that only this machine can reach</span></li>
+      <li><code>8sm login</code><span>signs you in to the server on this machine</span></li>
     </ol>
   </div>
 
