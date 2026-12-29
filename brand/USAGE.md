@@ -15,8 +15,8 @@
 
 ### One mark, any size, any theme
 
-Each glyph file is cropped to the artwork (224 × 360), so it fills whatever box you
-give it and keeps its proportions. Set one dimension and leave the other to follow.
+Each glyph file has a square canvas with the artwork centred and touching the top and
+bottom, so it drops into any square slot and keeps its proportions.
 
 ```html
 <img src="brand/marks/8auth-logo.svg" height="48" alt="8auth">

@@ -1,7 +1,7 @@
 .logo-8auth-box {
   display: inline-block;
   height: var(--8-logo-size, 1em);
-  aspect-ratio: 224 / 360;
+  aspect-ratio: 1;
   background-color: var(--8-logo, var(--8-phosphor, #0F5C42));
   -webkit-mask: url("marks/8auth-logo.svg") no-repeat center / contain;
   mask: url("marks/8auth-logo.svg") no-repeat center / contain;
