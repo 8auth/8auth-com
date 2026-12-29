@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" class="mark-8auth" width="224" height="360" viewBox="144 76 224 360" preserveAspectRatio="xMidYMid meet" overflow="visible" fill="currentColor" role="img" aria-label="8auth">
+<svg xmlns="http://www.w3.org/2000/svg" class="logo-8auth" width="224" height="360" viewBox="144 76 224 360" preserveAspectRatio="xMidYMid meet" overflow="visible" fill="currentColor" role="img" aria-label="8auth">
   <style>
-    .mark-8auth { color: #0F5C42; color: var(--8-mark, var(--8-phosphor, #0F5C42)); }
+    .logo-8auth { color: #0F5C42; color: var(--8-logo, var(--8-phosphor, #0F5C42)); }
     @media (prefers-color-scheme: dark) {
-      .mark-8auth { color: #6EE7A0; color: var(--8-mark, var(--8-phosphor, #6EE7A0)); }
+      .logo-8auth { color: #6EE7A0; color: var(--8-logo, var(--8-phosphor, #6EE7A0)); }
     }
     @media (max-height: 23px) {
-      .mark-8auth .keyhole { display: none; }
+      .logo-8auth .keyhole { display: none; }
     }
   </style>
   <path fill-rule="evenodd" d="M256 76a88 88 0 1 0 0 176 88 88 0 1 0 0-176Zm0 40a48 48 0 1 1 0 96 48 48 0 1 1 0-96Z"/>
