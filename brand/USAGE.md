@@ -17,7 +17,7 @@ ring.
 | `marks/8auth-appicon-dark.svg` | App icon, primary. |
 | `marks/8auth-appicon-phosphor.svg` | App icon, inverse. |
 | `marks/8auth-cell-glyph.svg` | Squared variant for mono-type contexts and stickers. |
-| `marks/8auth-favicon.svg` | The favicon: the round mark with a short line as the keyhole, light and dark. |
+| `marks/8auth-favicon.svg` | The favicon: the round mark with the small 8 in ink on a phosphor tile, larger than in the app icon so it reads at 16 px. The same in light and dark. |
 
 ### One mark, any size, any theme
 
@@ -55,8 +55,8 @@ A PNG can't adapt, so pick by background. All are square and transparent, at 512
 | `8auth-logo-dark-*.png` | Dark backgrounds | 12.91:1 on void |
 | `8auth-logo-any-*.png` | Unknown background, such as email or chat | 4.05:1 on void, 4.35:1 on paper |
 
-Minimum size: 24 px for the aperture glyph, 16 px for the cell glyph. The logo and the
-  favicon go down to 16 px, with the line.
+Minimum size: 24 px for the aperture glyph, 16 px for the cell glyph. The logo goes
+down to 16 px with its line, and the favicon with its tile.
 Clear space: the app-icon container is the clear space; standalone, keep one
 ring-weight (40/512 of the mark height) clear on all sides.
 
