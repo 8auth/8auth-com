@@ -28,7 +28,7 @@ The three pages share `assets/support.js`, which renders them in the browser. Ev
 - **Ground** near-black `#08090A`, panels `#0C0E11`, hairlines at 9% paper.
 - **One accent**, phosphor green `#6EE7A0`, 12.5:1 on the ground. No second brand hue, no gradients anywhere, ever.
 - **Type** IBM Plex Mono leads (display, headings, labels, code); IBM Plex Sans for running text only. Both SIL OFL, self-hostable.
-- **Mark** four circles, one 40/512 ring weight, two exact tangencies (R₁+r₂ = r₁+R₂ = 160) so both counters stay perfect circles. Minimum 24 px; below that use the cell glyph with the keyhole dropped.
+- **Mark** four circles, one 40/512 ring weight, two exact tangencies (R₁+r₂ = r₁+R₂ = 160) so both counters stay perfect circles. Minimum 24 px; below that use the cell glyph without the small 8. A small solid 8 at 32% scale sits in the lower ring as the key.
 - **Wordmark** the 8 is always typeset. All paper when the mark is beside it; green 8 with paper "auth" when the mark is absent. Never a green 8 mid-sentence.
 - **Dim tone** `#6A7076` is for terminal narration at 13 px+ only. Anything actionable or navigational is `#9BA1A7` or brighter at any size.
 

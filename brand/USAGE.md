@@ -1,5 +1,11 @@
 # 8auth brand assets
 
+## The idea
+
+The big 8 is the lock and the small solid 8 inside it is the key. **8auth. The lock and
+the key.** The small 8 is the big one at 32% with its holes filled, centred in the lower
+ring.
+
 ## Marks
 
 | File | Use |
@@ -11,7 +17,7 @@
 | `marks/8auth-appicon-dark.svg` | App icon, primary. |
 | `marks/8auth-appicon-phosphor.svg` | App icon, inverse. |
 | `marks/8auth-cell-glyph.svg` | Squared variant for mono-type contexts and stickers. |
-| `marks/8auth-favicon-16.svg` | 16 px favicon — keyhole removed on purpose. |
+| `marks/8auth-favicon-16.svg` | 16 px favicon, without the small 8 on purpose. |
 
 ### One mark, any size, any theme
 
@@ -30,7 +36,7 @@ bottom, so it drops into any square slot and keeps its proportions.
   otherwise the reader's system setting.
 - **As a mask** (`.logo-8auth-box`) or **inline**, it follows `--8-phosphor`.
 - `--8-logo` overrides the colour for those two, for example `--8-logo: currentColor`.
-- As an image or a mask under 24 px high, the keyhole drops out on its own.
+- As an image or a mask under 24 px high, the small 8 drops out on its own.
 - The app icons take `--8-icon-ground` and `--8-icon-mark` when inline.
 - A mask needs the page to come from a web server. Browsers block it on `file://`.
 
@@ -53,7 +59,7 @@ Clear space: the app-icon container is the clear space; standalone, keep one
 ring-weight (40/512 of the mark height) clear on all sides.
 
 Never: gradients, glow, bevel, scanlines, added shields or keys, per-product
-recolouring, redrawn counters, a nudged keyhole.
+recolouring, redrawn counters, a moved, resized or hollowed-out small 8.
 
 ## Wordmark
 
