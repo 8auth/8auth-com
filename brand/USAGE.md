@@ -63,24 +63,26 @@ recolouring, redrawn counters, a moved, resized or hollowed-out small 8.
 
 ## Wordmark
 
-The 8 is always typeset — the mark is never substituted for the character (it is
-narrower and lighter than a Mono 600 figure because it also has to work at 24 px).
+The 8 is always typeset. The mark never stands in for the character, because it is
+narrower and lighter than a Mono 600 figure.
 
 - **Mark present:** wordmark is all paper. Two greens across a small gap fight.
-- **Mark absent:** green 8, paper "auth" — the type-only lockup, for email
-  signatures, slide and docs footers, and plain-text-adjacent contexts.
+- **Mark absent:** green 8, paper "auth". This is the type-only lockup, for email
+  signatures, slide and docs footers, and other places that are mostly text.
 - **Never** a green 8 inside a sentence, or in nav beside the mark.
 
 ## Colour and type
 
 Import `8auth-tokens.css` and use the variables. `8auth-tokens.json` is the same
-set for non-CSS consumers. Fonts are IBM Plex Mono and IBM Plex Sans (SIL OFL,
-self-hostable). Mono leads: display, headings, labels, and code. Sans is for
+set for non-CSS consumers. Fonts are IBM Plex Mono and IBM Plex Sans (SIL OFL), and
+the files are in `assets/fonts/`. Mono leads: display, headings, labels, and code. Sans is for
 running text only.
+
+Text is never darker than `#9BA1A7` on a dark ground. `--8-dim` is for lines and borders.
 
 ## CLI output
 
-Four glyphs only — `✓` verified, `✗` refused, `!` attention, `‣` narration.
-Mask secret values by default; revealing requires an explicit flag. Every refusal
-names the policy that refused it. Honour `NO_COLOR` and non-TTY output. No ASCII
+Four glyphs only: `✓` verified, `✗` refused, `!` attention, `‣` narration.
+Mask secret values by default; revealing requires an explicit flag. A refusal
+says what was refused, and never gives away a path the reader may not see. Honour `NO_COLOR` and non-TTY output. No ASCII
 banners, no emoji, no spinner past 2 s without a message.

@@ -2,7 +2,6 @@
   "$meta": {
     "name": "8auth brand system",
     "version": "1.0.0",
-    "supersedes": "0.1.0",
     "theme": "dark-first"
   },
   "ground": {
@@ -50,10 +49,10 @@
       "#F2F1EE"
     ],
     "phosphor": [
-      "#2A1A06",
-      "#5C3506",
-      "#8C500A",
-      "#2E8F5E",
+      "#06231A",
+      "#0A3A2A",
+      "#0F5C42",
+      "#14805C",
       "#2FB57F",
       "#6EE7A0",
       "#A6F5C6"
@@ -67,11 +66,7 @@
   },
   "fonts": {
     "mono": "IBM Plex Mono",
-    "sans": "IBM Plex Sans",
-    "alternate": {
-      "display": "Space Grotesk",
-      "mono": "JetBrains Mono"
-    }
+    "sans": "IBM Plex Sans"
   },
   "type": {
     "display": {
@@ -88,7 +83,7 @@
     },
     "body": {
       "family": "sans",
-      "weight": 450,
+      "weight": 400,
       "size": 16,
       "lineHeight": 1.6
     },
