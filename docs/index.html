@@ -44,7 +44,7 @@
 
   <h2 id="server">2 · Start a server and log in</h2>
   <p><code><span class="flag">--dev</span></code> will start a test server that listens on a local socket only, so nothing outside your machine can reach it. It needs no certificate.</p>
-  <p>A server on another machine does need one. If its certificate isn't a public one, you'll give that certificate to <code>8sm</code>, and it will trust exactly that one and no other. There won't be a way to skip the check.</p>
+  <p>A server on another machine does need one. If its certificate isn't a public one, you'll give <code>8sm</code> the certificate of your own private authority, and it will trust only what that authority issued for your server's name. There won't be a way to skip the check.</p>
   <div class="term">
     <header><b>Planned interface</b><span>what we plan to build, not a recording</span></header>
     <ol>
