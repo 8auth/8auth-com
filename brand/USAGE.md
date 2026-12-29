@@ -37,6 +37,17 @@ bottom, so it drops into any square slot and keeps its proportions.
 Measured contrast: 7.07:1 for the light-mode green on paper and 12.91:1 for phosphor
 on void.
 
+### PNG, for places that don't take SVG
+
+A PNG can't adapt, so pick by background. All are square and transparent, at 512 and
+1024 px, in `png/`.
+
+| File | Use | Contrast |
+|---|---|---|
+| `8auth-logo-light-*.png` | Light backgrounds | 7.07:1 on paper |
+| `8auth-logo-dark-*.png` | Dark backgrounds | 12.91:1 on void |
+| `8auth-logo-any-*.png` | Unknown background, such as email or chat | 4.05:1 on void, 4.35:1 on paper |
+
 Minimum size: 24 px for the aperture glyph, 16 px for the cell glyph.
 Clear space: the app-icon container is the clear space; standalone, keep one
 ring-weight (40/512 of the mark height) clear on all sides.

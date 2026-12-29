@@ -19,6 +19,7 @@ The three pages share `assets/support.js`, which renders them in the browser. Ev
 | `brand/8auth-tokens.css` | Design tokens as CSS custom properties, dark-first with a documented light inversion. |
 | `brand/8auth-tokens.json` | The same tokens for non-CSS consumers, plus mark construction figures and the CLI glyph set. |
 | `brand/marks/` | Mark suite: one scalable light and dark mark (`8auth-logo.svg`), fixed glyphs in phosphor, ink and paper, app icon (primary and inverse), squared cell glyph, 16 px favicon. |
+| `brand/png/` | The logo as PNG for light, dark and unknown backgrounds, 512 and 1024 px. |
 | `brand/USAGE.md` | Short asset-usage rules for contributors. |
 | `templates/product-README.md` | README for the 8auth / secrets product repository, ready to drop in. |
 
