@@ -1,305 +1,164 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>8auth / secrets</title>
+<title>8auth Secrets: secrets, beside the app</title>
+<meta name="description" content="We're building a small, self-hosted secrets manager that runs beside your app. It's in development and there's no release yet.">
+<meta name="theme-color" content="#08090A">
+<link rel="canonical" href="https://8auth.com/">
 <link rel="icon" type="image/svg+xml" href="brand/marks/8auth-favicon-16.svg">
-<script src="assets/support.js"></script>
+<link rel="icon" type="image/png" sizes="32x32" href="brand/png/8auth-favicon-32.png">
+<link rel="apple-touch-icon" href="brand/png/8auth-touch-icon-180.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="8auth">
+<meta property="og:url" content="https://8auth.com/">
+<meta property="og:title" content="8auth Secrets: secrets, beside the app">
+<meta property="og:description" content="We're building a small, self-hosted secrets manager that runs beside your app. It's in development and there's no release yet.">
+<meta property="og:image" content="https://8auth.com/brand/png/8auth-social-1200x630.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="8auth Secrets. Secrets, beside the app. In development.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="brand/8auth-tokens.css">
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-<x-dc>
-<helmet>
-<meta name="description" content="8auth Secrets — an open-source, MIT-licensed secrets manager that runs beside your app as one small signed binary."></meta>
-<link rel="preconnect" href="https://fonts.googleapis.com"></link>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"></link>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;450;500;600&display=swap"></link>
-<style>
-  *{box-sizing:border-box}
-  body{margin:0;background:#08090A;color:#F2F1EE;font-family:'IBM Plex Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-  a{color:#6EE7A0;text-decoration:none}
-  a:hover{color:#A6F5C6}
-  ::selection{background:#6EE7A0;color:#0E1013}
-  @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
-</style>
-</helmet>
-
-<div ref="{{ rootRef }}" style="--a:#6EE7A0;background:#08090A;min-height:100vh;overflow-x:hidden">
-
-  <div style="display:flex;justify-content:center;gap:10px;align-items:center;padding:9px 20px;background:#101317;border-bottom:1px solid rgba(242,241,238,.08);font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.03em;color:#9BA1A7;flex-wrap:wrap">
-    <span style="color:var(--a,#6EE7A0);font-weight:600">PRE-1.0</span>
-    <span style="color:#3A4046">/</span>
-    <span>specification is public and implementation is in progress — capability language below states what the project is built and gated to do</span>
+<div class="status"><b>IN DEVELOPMENT</b><span>There's no release yet. Don't use it for real secrets.</span></div>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><svg class="mark" viewBox="0 0 512 512" width="26" height="26" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M256 76a88 88 0 1 0 0 176 88 88 0 1 0 0-176Zm0 40a48 48 0 1 1 0 96 48 48 0 1 1 0-96Z"/><path fill="currentColor" fill-rule="evenodd" d="M256 212a112 112 0 1 0 0 224 112 112 0 1 0 0-224Zm0 40a72 72 0 1 1 0 144 72 72 0 1 1 0-144ZM237.02 315.36A28.16 28.16 0 1 1 274.98 315.36A35.84 35.84 0 1 1 237.02 315.36Z"/></svg><span>8auth <span class="path">/ secrets</span></span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#commands">commands</a>
+      <a href="#boundary">boundary</a>
+      <a href="#goals">goals</a>
+      <a href="#compat">compatibility</a>
+      <a href="docs/index.html">quickstart</a>
+      <a class="out" href="https://github.com/8auth"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.9 10.9c.6.1.8-.2.8-.6v-2.2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.7 2.7 1.2 3.4.9.1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11 11 0 0 1 6 0C16.6 3.6 17.6 4 17.6 4c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .4.2.7.8.6A11.5 11.5 0 0 0 23.5 12A11.5 11.5 0 0 0 12 .5Z"/></svg>github</a>
+    </nav>
   </div>
+</header>
 
-  <header style="position:sticky;top:0;z-index:40;backdrop-filter:blur(14px);background:rgba(8,9,10,.82);border-bottom:1px solid rgba(242,241,238,.08)">
-    <div style="width:min(1240px,calc(100% - 48px));margin:0 auto;min-height:66px;display:flex;align-items:center;justify-content:space-between;gap:24px">
-      <a href="#top" style="display:flex;align-items:center;gap:11px;color:#F2F1EE">
-        <svg viewBox="0 0 512 512" style="width:26px;height:26px;color:var(--a,#6EE7A0);display:block" aria-label="8auth"><path fill="currentColor" fill-rule="evenodd" d="M256 76a88 88 0 1 0 0 176 88 88 0 1 0 0-176Zm0 40a48 48 0 1 1 0 96 48 48 0 1 1 0-96Z"></path><path fill="currentColor" fill-rule="evenodd" d="M256 212a112 112 0 1 0 0 224 112 112 0 1 0 0-224Zm0 40a72 72 0 1 1 0 144 72 72 0 1 1 0-144ZM237.02 315.36A28.16 28.16 0 1 1 274.98 315.36A35.84 35.84 0 1 1 237.02 315.36Z"></path></svg>
-        <span style="font-family:'IBM Plex Mono',monospace;font-size:16px;font-weight:600;letter-spacing:-.02em">8auth</span>
-        <span style="font-family:'IBM Plex Mono',monospace;font-size:16px;font-weight:400;color:#6A7076;letter-spacing:-.02em">/ secrets</span>
-      </a>
-      <nav style="display:flex;align-items:center;gap:4px;font-family:'IBM Plex Mono',monospace;font-size:12.5px">
-        <a href="#start" style="padding:8px 11px;color:#9BA1A7;border-radius:6px">quickstart</a>
-        <a href="#boundary" style="padding:8px 11px;color:#9BA1A7;border-radius:6px">boundary</a>
-        <a href="#budgets" style="padding:8px 11px;color:#9BA1A7;border-radius:6px">budgets</a>
-        <a href="#compat" style="padding:8px 11px;color:#9BA1A7;border-radius:6px">compatibility</a>
-        <a href="docs/" style="padding:8px 11px;color:#9BA1A7;border-radius:6px">docs</a>
-        <a href="#repo" style="display:flex;align-items:center;gap:8px;margin-left:8px;padding:8px 12px;border:1px solid rgba(242,241,238,.16);border-radius:6px;color:#F2F1EE" style-hover="border-color:#6EE7A0;color:#6EE7A0">
-          <svg viewBox="0 0 24 24" style="width:14px;height:14px;fill:currentColor"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.9 10.9c.6.1.8-.2.8-.6v-2.2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.7 2.7 1.2 3.4.9.1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11 11 0 0 1 6 0C16.6 3.6 17.6 4 17.6 4c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .4.2.7.8.6A11.5 11.5 0 0 0 23.5 12A11.5 11.5 0 0 0 12 .5Z"></path></svg>
-          github
-        </a>
-      </nav>
+<main id="top">
+<section class="wrap hero">
+  <div>
+    <div class="eyebrow">In development · self-hosted</div>
+    <h1>Secrets,<br>beside<br>the app.</h1>
+    <p class="lead">We're building a secrets manager that runs on one server, beside your app, and hands your process the values it needs. No cluster to operate. No remote command execution, ever.</p>
+    <div class="actions">
+      <a class="btn main" href="docs/index.html">Planned quickstart →</a>
+      <a class="btn" href="#boundary">What it won't do</a>
     </div>
-  </header>
+    <div class="stats">
+      <div><b>≤ 8 MiB</b>goal for the CLI on disk</div>
+      <div><b>≤ 24 MiB</b>goal for an idle server's memory</div>
+      <div><b>0</b>helper processes in an idle agent, a goal too</div>
+    </div>
+    <p class="note">These are goals. We haven't measured them.</p>
+  </div>
+  <div class="term">
+    <header><b>Planned interface</b><span>none of this runs yet</span></header>
+    <ol>
+      <li><code>8smd <span class="flag">--dev</span></code><span>starts a local test server and prints its certificate pin</span></li>
+      <li><code>8sm login <span class="flag">--pin</span> sha256:&lt;pin&gt;</code><span>trusts that server and starts a session</span></li>
+      <li><code>8sm import .env <span class="flag">--project</span> payments <span class="flag">--environment</span> dev</code><span>stores each line of the file as a versioned value</span></li>
+      <li><code>8sm run <span class="flag">--project</span> payments <span class="flag">--environment</span> dev -- ./payments-api</code><span>starts your app with the values it needs</span></li>
+      <li class="cursor"><code></code></li>
+    </ol>
+  </div>
+</section>
 
-  <section id="top" style="width:min(1240px,calc(100% - 48px));margin:0 auto;padding:88px 0 26px">
-    <div style="display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:64px;align-items:center">
-      <div>
-        <div style="display:flex;align-items:center;gap:10px;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--a,#6EE7A0);font-weight:600">
-          <span style="width:22px;height:1px;background:currentColor;display:block"></span>
-          MIT licensed · self-hosted
-        </div>
-        <h1 style="margin:22px 0 0;font-family:'IBM Plex Mono',monospace;font-size:clamp(46px,5.6vw,78px);font-weight:600;line-height:.96;letter-spacing:-.055em;text-wrap:balance">Secrets,<br>beside<br>the app.</h1>
-        <p style="margin:26px 0 0;max-width:520px;font-size:19px;line-height:1.5;color:#9BA1A7;letter-spacing:-.011em;text-wrap:pretty">A secrets manager that installs as one small signed binary, runs on a single node without consensus infrastructure, and injects values into your process. No cluster to operate. No remote command execution — ever.</p>
-        <div style="display:flex;gap:10px;margin-top:32px;flex-wrap:wrap">
-          <a href="#start" style="display:flex;align-items:center;gap:9px;padding:13px 20px;background:var(--a,#6EE7A0);color:#0E1013;border-radius:7px;font-family:'IBM Plex Mono',monospace;font-size:13.5px;font-weight:600" style-hover="background:#A6F5C6">Quickstart <span style="opacity:.6">→</span></a>
-          <a href="#repo" style="display:flex;align-items:center;gap:9px;padding:13px 20px;border:1px solid rgba(242,241,238,.18);color:#F2F1EE;border-radius:7px;font-family:'IBM Plex Mono',monospace;font-size:13.5px;font-weight:500" style-hover="border-color:rgba(242,241,238,.4)">Read the spec</a>
-        </div>
-        <div style="display:flex;flex-wrap:wrap;gap:0;margin-top:44px;border-top:1px solid rgba(242,241,238,.09)">
-          <div style="flex:1 1 120px;padding:16px 18px 0 0">
-            <div style="font-family:'IBM Plex Mono',monospace;font-size:22px;font-weight:600;letter-spacing:-.03em">8 MiB</div>
-            <div style="font-size:12.5px;color:#6A7076;margin-top:3px">stripped CLI binary</div>
-          </div>
-          <div style="flex:1 1 120px;padding:16px 18px 0;border-left:1px solid rgba(242,241,238,.09)">
-            <div style="font-family:'IBM Plex Mono',monospace;font-size:22px;font-weight:600;letter-spacing:-.03em">24 MiB</div>
-            <div style="font-size:12.5px;color:#6A7076;margin-top:3px">idle server RSS budget</div>
-          </div>
-          <div style="flex:1 1 120px;padding:16px 0 0 18px;border-left:1px solid rgba(242,241,238,.09)">
-            <div style="font-family:'IBM Plex Mono',monospace;font-size:22px;font-weight:600;letter-spacing:-.03em">0</div>
-            <div style="font-size:12.5px;color:#6A7076;margin-top:3px">resident executors at idle</div>
-          </div>
-        </div>
-      </div>
+<section class="wrap block" id="commands">
+  <div class="title"><span>01</span><h2>The whole workflow should be a handful of commands.</h2></div>
+  <div class="cells" style="border-top:0">
+    <div><h3>8sm put &lt;path&gt;</h3><p>Will write a new version. The value comes from a hidden prompt, a file or a descriptor and never from the command line, so it stays out of your shell history.</p></div>
+    <div><h3>8sm ls &lt;path&gt;</h3><p>Will list what's under a path. Projects and environments are part of the path, with no big organisation model to set up first.</p></div>
+    <div><h3>8sm run -- ./app</h3><p>Will start your program with the values in its environment, in files or on a file descriptor. You get your program's own exit code back.</p></div>
+    <div><h3>8sm stage · promote</h3><p>Will store a new value without serving it, then switch to it when you say so. The old one keeps working at its source until you revoke it there.</p></div>
+    <div><h3>8sm rm · undelete · destroy</h3><p>A deleted version will come back with undelete. A destroyed one won't, and that's why it's a separate command.</p></div>
+    <div><h3>8sm import · export</h3><p>Will read and write <code>.env</code>, JSON, YAML and shell files. Your data should leave as easily as it arrives.</p></div>
+  </div>
+  <div class="strip"><span class="label">Goal</span><p>Install it, log in, import a <code class="green">.env</code> and run your app with the values, all in under five minutes. Not tested with outside users.</p></div>
+</section>
 
-      <div style="border:1px solid rgba(242,241,238,.11);border-radius:12px;background:#0C0E11;box-shadow:0 40px 90px rgba(0,0,0,.5);overflow:hidden">
-        <div style="display:flex;align-items:center;justify-content:space-between;padding:0 14px;height:42px;border-bottom:1px solid rgba(242,241,238,.08);background:#101317">
-          <div style="display:flex;gap:7px"><span style="width:9px;height:9px;border-radius:50%;background:#2A2F35;display:block"></span><span style="width:9px;height:9px;border-radius:50%;background:#2A2F35;display:block"></span><span style="width:9px;height:9px;border-radius:50%;background:#2A2F35;display:block"></span></div>
-          <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#6A7076;letter-spacing:.04em">zsh — ~/payments-api</div>
-          <div style="width:44px"></div>
-        </div>
-        <div style="padding:24px 22px 26px;font-family:'IBM Plex Mono',monospace;font-size:13.5px;line-height:2.05;letter-spacing:-.005em">
-          <div><span style="color:var(--a,#6EE7A0)">$</span> curl -fsSL https://8auth.dev/install.sh | sh</div>
-          <div style="color:#6A7076;padding-left:16px">installed 8sm 0.4.2 · 8.0 MiB · signature verified</div>
-          <div style="height:12px"></div>
-          <div><span style="color:var(--a,#6EE7A0)">$</span> 8sm import .env --project payments --env production</div>
-          <div style="padding-left:16px"><span style="color:#6EE7A0">✓</span> <span style="color:#C9CFD4">12 values written · version 1 created</span></div>
-          <div style="height:12px"></div>
-          <div><span style="color:var(--a,#6EE7A0)">$</span> 8sm run --env production -- ./payments-api</div>
-          <div style="padding-left:16px"><span style="color:#6EE7A0">✓</span> <span style="color:#C9CFD4">workload authenticated</span></div>
-          <div style="padding-left:16px"><span style="color:#6EE7A0">✓</span> <span style="color:#C9CFD4">12 values injected into the child environment</span></div>
-          <div style="padding-left:16px"><span style="color:#6A7076">‣ process started without a resident executor</span></div>
-          <div style="height:12px"></div>
-          <div><span style="color:var(--a,#6EE7A0)">$</span> <span style="display:inline-block;width:8px;height:16px;background:#F2F1EE;vertical-align:-3px;animation:blink 1.1s steps(1) infinite"></span></div>
-        </div>
-      </div>
-    </div>
-  </section>
+<section class="wrap block" id="boundary">
+  <div class="title"><span>02</span><h2>What it won't do.</h2></div>
+  <p class="intro">The more a secrets manager can do, the more can go wrong with it. We're leaving these four out on purpose, and they stay out.</p>
+  <div class="grid two">
+    <div class="card no"><h3>No remote command execution</h3><p>There won't be an endpoint that runs code on your hosts. A service that holds your secrets and can also run commands is a much bigger thing to trust.</p></div>
+    <div class="card no"><h3>No resident executor</h3><p>The local agent will be optional. While it's idle it should keep no helper processes around, and CI jobs won't need it at all.</p></div>
+    <div class="card no"><h3>No consensus infrastructure</h3><p>One server with local encrypted storage will be enough. You won't need a cluster or a separate database to run it.</p></div>
+    <div class="card no"><h3>No secret values in the audit trail</h3><p>We'll record who read what and never the value itself. The trail is meant to be tamper-evident against a checkpoint you keep somewhere else. That's not the same as tamper-proof, and we won't call it that.</p></div>
+  </div>
+</section>
 
-  <section id="start" style="width:min(1240px,calc(100% - 48px));margin:0 auto;padding:92px 0 0">
-    <div style="display:flex;align-items:baseline;gap:16px;border-bottom:1px solid rgba(242,241,238,.09);padding-bottom:20px">
-      <span style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--a,#6EE7A0);letter-spacing:.14em;font-weight:600">01</span>
-      <h2 style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:clamp(28px,3.3vw,42px);font-weight:600;letter-spacing:-.045em">The whole workflow is a handful of commands.</h2>
+<section class="wrap block" id="goals">
+  <div class="title"><span>03</span><h2>Goals, not measurements.</h2></div>
+  <p class="intro">We want it small enough to sit next to your app. These are the numbers we're aiming for. We haven't measured any of them, and they may change once we do.</p>
+  <div class="grid goals">
+    <table class="num">
+      <thead><tr><th scope="col">Part and condition</th><th scope="col">Goal</th></tr></thead>
+      <tbody>
+        <tr><td><code>8smd</code> memory, idle, single server</td><td>≤ 24 MiB</td></tr>
+        <tr><td><code>8smd</code> memory, 100 readers, 100,000 entries, 10 minutes</td><td>≤ 64 MiB</td></tr>
+        <tr><td><code>8smd</code> start to ready, warm cache, 100,000 entries</td><td>≤ 250 ms</td></tr>
+        <tr><td><code>8sm-agent</code> memory, idle, smallest build</td><td>≤ 8 MiB</td></tr>
+        <tr><td>Server state per enrolled agent that isn't connected</td><td>≤ 1 KiB</td></tr>
+        <tr><td><code>8sm</code> on disk, stripped, Linux x86-64</td><td>≤ 8 MiB</td></tr>
+      </tbody>
+    </table>
+    <div class="grid">
+      <div class="card"><div class="label">How we'll measure</div><p>Memory here means anonymous resident memory, idle and under load. A number stays a goal until we've measured it and can show how.</p></div>
+      <div class="card"><div class="label">When a goal fights a control</div><p>The security control wins. We won't save memory by making one weaker.</p></div>
     </div>
-    <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:rgba(242,241,238,.09);border:1px solid rgba(242,241,238,.09);border-top:0">
-      <div style="background:#0A0C0E;padding:26px 24px 28px">
-        <div style="font-family:'IBM Plex Mono',monospace;font-size:14px;color:var(--a,#6EE7A0);font-weight:500">8sm put DATABASE_URL</div>
-        <p style="margin:12px 0 0;font-size:14.5px;line-height:1.55;color:#9BA1A7">Writes a new immutable version atomically. Values are read from stdin so they never enter shell history.</p>
-      </div>
-      <div style="background:#0A0C0E;padding:26px 24px 28px">
-        <div style="font-family:'IBM Plex Mono',monospace;font-size:14px;color:var(--a,#6EE7A0);font-weight:500">8sm ls payments/production</div>
-        <p style="margin:12px 0 0;font-size:14.5px;line-height:1.55;color:#9BA1A7">Hierarchical listing across projects and environments — without a heavy organizational model to configure first.</p>
-      </div>
-      <div style="background:#0A0C0E;padding:26px 24px 28px">
-        <div style="font-family:'IBM Plex Mono',monospace;font-size:14px;color:var(--a,#6EE7A0);font-weight:500">8sm run -- ./app</div>
-        <p style="margin:12px 0 0;font-size:14.5px;line-height:1.55;color:#9BA1A7">Executes your process with values injected as environment variables or rendered files. The CLI exits with the child's code.</p>
-      </div>
-      <div style="background:#0A0C0E;padding:26px 24px 28px">
-        <div style="font-family:'IBM Plex Mono',monospace;font-size:14px;color:var(--a,#6EE7A0);font-weight:500">8sm stage · promote</div>
-        <p style="margin:12px 0 0;font-size:14.5px;line-height:1.55;color:#9BA1A7">Rotation is a first-class auditable state machine, not a convention you maintain by hand.</p>
-      </div>
-      <div style="background:#0A0C0E;padding:26px 24px 28px">
-        <div style="font-family:'IBM Plex Mono',monospace;font-size:14px;color:var(--a,#6EE7A0);font-weight:500">8sm rm · undelete · destroy</div>
-        <p style="margin:12px 0 0;font-size:14.5px;line-height:1.55;color:#9BA1A7">Soft deletion is recoverable. Destruction is explicit, separate, and irreversible by design.</p>
-      </div>
-      <div style="background:#0A0C0E;padding:26px 24px 28px">
-        <div style="font-family:'IBM Plex Mono',monospace;font-size:14px;color:var(--a,#6EE7A0);font-weight:500">8sm export --format yaml</div>
-        <p style="margin:12px 0 0;font-size:14.5px;line-height:1.55;color:#9BA1A7">Round-trips <code style="font-family:'IBM Plex Mono',monospace;color:#C9CFD4">.env</code>, JSON, YAML, and shell. Your data leaves as easily as it arrives.</p>
-      </div>
-    </div>
-    <div style="display:flex;align-items:center;gap:14px;padding:18px 22px;border:1px solid rgba(242,241,238,.09);border-top:0;background:#0C0E11;flex-wrap:wrap">
-      <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;color:#6A7076;text-transform:uppercase">Target</span>
-      <span style="font-size:14.5px;color:#C9CFD4">Install, authenticate, import a <code style="font-family:'IBM Plex Mono',monospace;color:var(--a,#6EE7A0)">.env</code>, and run your app with injected values in under five minutes — measured in moderated usability testing, TLS trust included, no web UI required.</span>
-    </div>
-  </section>
+  </div>
+  <div class="card wide hot">
+    <div class="label">What it's written in</div>
+    <p>8auth Secrets is written in <a href="https://github.com/anthropics/rattle">Rattle</a>, a language made by Anthropic. Rattle is a research preview and nobody has audited it, so that's one more reason to keep real secrets away for now. We set these goals before we chose the language.</p>
+  </div>
+</section>
 
-  <section id="boundary" style="width:min(1240px,calc(100% - 48px));margin:0 auto;padding:92px 0 0">
-    <div style="display:flex;align-items:baseline;gap:16px;border-bottom:1px solid rgba(242,241,238,.09);padding-bottom:20px">
-      <span style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--a,#6EE7A0);letter-spacing:.14em;font-weight:600">02</span>
-      <h2 style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:clamp(28px,3.3vw,42px);font-weight:600;letter-spacing:-.045em">What it will not do.</h2>
-    </div>
-    <p style="margin:22px 0 30px;max-width:720px;font-size:17px;line-height:1.55;color:#9BA1A7">Most of a secrets manager's risk comes from capabilities it accumulated. These four absences are commitments, not gaps in the roadmap.</p>
-    <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px">
-      <div style="border:1px solid rgba(242,241,238,.11);border-radius:10px;padding:26px 26px 28px;background:#0C0E11">
-        <div style="display:flex;align-items:center;gap:11px"><span style="font-family:'IBM Plex Mono',monospace;color:#FF6B57;font-size:17px">✗</span><h3 style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:17.5px;font-weight:600;letter-spacing:-.03em">No remote command execution</h3></div>
-        <p style="margin:12px 0 0;font-size:14.5px;line-height:1.6;color:#9BA1A7">There is no endpoint that runs code on your hosts. A secrets service that can execute is an administration plane, and an administration plane is a much larger thing to trust.</p>
-      </div>
-      <div style="border:1px solid rgba(242,241,238,.11);border-radius:10px;padding:26px 26px 28px;background:#0C0E11">
-        <div style="display:flex;align-items:center;gap:11px"><span style="font-family:'IBM Plex Mono',monospace;color:#FF6B57;font-size:17px">✗</span><h3 style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:17.5px;font-weight:600;letter-spacing:-.03em">No resident executor</h3></div>
-        <p style="margin:12px 0 0;font-size:14.5px;line-height:1.6;color:#9BA1A7">The optional local agent holds zero executor processes while idle, caches within a bounded budget, and speaks over a Unix domain socket. CI never needs it at all.</p>
-      </div>
-      <div style="border:1px solid rgba(242,241,238,.11);border-radius:10px;padding:26px 26px 28px;background:#0C0E11">
-        <div style="display:flex;align-items:center;gap:11px"><span style="font-family:'IBM Plex Mono',monospace;color:#FF6B57;font-size:17px">✗</span><h3 style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:17.5px;font-weight:600;letter-spacing:-.03em">No consensus infrastructure</h3></div>
-        <p style="margin:12px 0 0;font-size:14.5px;line-height:1.6;color:#9BA1A7">Fully operable as a single node with file storage. Start-to-ready is budgeted at 250 ms with a warm cache and 100K entries; one second at a million.</p>
-      </div>
-      <div style="border:1px solid rgba(242,241,238,.11);border-radius:10px;padding:26px 26px 28px;background:#0C0E11">
-        <div style="display:flex;align-items:center;gap:11px"><span style="font-family:'IBM Plex Mono',monospace;color:#FF6B57;font-size:17px">✗</span><h3 style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:17.5px;font-weight:600;letter-spacing:-.03em">No secret values in the audit trail</h3></div>
-        <p style="margin:12px 0 0;font-size:14.5px;line-height:1.6;color:#9BA1A7">Events are queryable and tamper-evident against a retained external checkpoint. Values are never written into them. "Tamper-evident" is the honest word; we don't say tamper-proof.</p>
-      </div>
-    </div>
-  </section>
+<section class="wrap block" id="compat">
+  <div class="title"><span>04</span><h2>Planned: adapters at the edge, neutral at the core.</h2></div>
+  <div class="grid three">
+    <div class="card"><h3>Vault KV v2 clients</h3><p>We plan Vault KV v2 client compatibility, so tools that already speak it can read from 8auth Secrets. That's the KV v2 part only, not all of Vault.</p></div>
+    <div class="card"><h3>HTTPS and JSON</h3><p>One plain API for everything, with an OpenAPI document you can generate clients from.</p></div>
+    <div class="card"><h3>Connectors, three ways</h3><p>Import once, import on a schedule, or read through. They'll only ever read from the other side.</p></div>
+  </div>
+  <div class="card wide">
+    <div class="label">A new value moves in one direction</div>
+    <div class="states"><b>pending</b><span>→</span><b class="on">current</b><span>→</span><b>previous</b><span>→</span><b>retired</b></div>
+    <p>You stage a value, check that it works, then promote it. Going back to an older one will make a new version, so the history stays straight.</p>
+    <div class="label" style="margin-top:28px">Deleting is a separate thing</div>
+    <div class="states"><b>active</b><span>⇄</span><b>deleted</b><span>→</span><b class="off">destroyed</b></div>
+    <p>Each of these steps will leave an audit event. Destroying a version is the only one you can't take back.</p>
+  </div>
+</section>
 
-  <section id="budgets" style="width:min(1240px,calc(100% - 48px));margin:0 auto;padding:92px 0 0">
-    <div style="display:flex;align-items:baseline;gap:16px;border-bottom:1px solid rgba(242,241,238,.09);padding-bottom:20px">
-      <span style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--a,#6EE7A0);letter-spacing:.14em;font-weight:600">03</span>
-      <h2 style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:clamp(28px,3.3vw,42px);font-weight:600;letter-spacing:-.045em">Budgets, gated in CI.</h2>
+<section class="wrap block" id="repo">
+  <div class="card repo">
+    <div>
+      <div class="label green">Not published yet</div>
+      <h2>Read it before<br>you trust it.</h2>
+      <p class="lead">You can't do that yet. The code and the specification are still private, so there's nothing here for you to check. We'll publish both under the MIT licence, and that's the time to decide if you trust us.</p>
+      <div class="actions"><a class="btn main" href="https://github.com/8auth">github.com/8auth</a><a class="btn" href="docs/index.html">Planned quickstart</a></div>
     </div>
-    <div style="display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:26px;align-items:start;margin-top:30px">
-      <div style="border:1px solid rgba(242,241,238,.11);border-radius:10px;overflow:hidden;background:#0C0E11">
-        <div style="display:grid;grid-template-columns:1fr 118px;gap:16px;padding:13px 22px;background:#101317;border-bottom:1px solid rgba(242,241,238,.08);font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#9BA1A7">
-          <span>Component and condition</span><span style="text-align:right">Budget</span>
-        </div>
-        <div style="display:grid;grid-template-columns:1fr 118px;gap:16px;padding:15px 22px;border-bottom:1px solid rgba(242,241,238,.06);font-size:14px;color:#C9CFD4"><span><code style="font-family:'IBM Plex Mono',monospace;color:#F2F1EE">8smd</code> anonymous RSS, idle, single node</span><span style="text-align:right;font-family:'IBM Plex Mono',monospace;color:var(--a,#6EE7A0)">≤ 24 MiB</span></div>
-        <div style="display:grid;grid-template-columns:1fr 118px;gap:16px;padding:15px 22px;border-bottom:1px solid rgba(242,241,238,.06);font-size:14px;color:#C9CFD4"><span><code style="font-family:'IBM Plex Mono',monospace;color:#F2F1EE">8smd</code> RSS · 100 readers · 100K entries · 10 min</span><span style="text-align:right;font-family:'IBM Plex Mono',monospace;color:var(--a,#6EE7A0)">≤ 64 MiB</span></div>
-        <div style="display:grid;grid-template-columns:1fr 118px;gap:16px;padding:15px 22px;border-bottom:1px solid rgba(242,241,238,.06);font-size:14px;color:#C9CFD4"><span>Integration suite under cgroup v2 <code style="font-family:'IBM Plex Mono',monospace;color:#F2F1EE">memory.max</code></span><span style="text-align:right;font-family:'IBM Plex Mono',monospace;color:var(--a,#6EE7A0)">96 MiB · 0 OOM</span></div>
-        <div style="display:grid;grid-template-columns:1fr 118px;gap:16px;padding:15px 22px;border-bottom:1px solid rgba(242,241,238,.06);font-size:14px;color:#C9CFD4"><span><code style="font-family:'IBM Plex Mono',monospace;color:#F2F1EE">8sm-agent</code> RSS, idle, minimal build</span><span style="text-align:right;font-family:'IBM Plex Mono',monospace;color:var(--a,#6EE7A0)">≤ 8 MiB</span></div>
-        <div style="display:grid;grid-template-columns:1fr 118px;gap:16px;padding:15px 22px;border-bottom:1px solid rgba(242,241,238,.06);font-size:14px;color:#C9CFD4"><span>Server state per enrolled agent, no connection or watch</span><span style="text-align:right;font-family:'IBM Plex Mono',monospace;color:var(--a,#6EE7A0)">≤ 1 KiB</span></div>
-        <div style="display:grid;grid-template-columns:1fr 118px;gap:16px;padding:15px 22px;border-bottom:1px solid rgba(242,241,238,.06);font-size:14px;color:#C9CFD4"><span>Start-to-ready, warm cache, 1M entries</span><span style="text-align:right;font-family:'IBM Plex Mono',monospace;color:var(--a,#6EE7A0)">≤ 1 s</span></div>
-        <div style="display:grid;grid-template-columns:1fr 118px;gap:16px;padding:15px 22px;font-size:14px;color:#C9CFD4"><span>Unbounded queues · mandatory resident plugins</span><span style="text-align:right;font-family:'IBM Plex Mono',monospace;color:#FF6B57">prohibited</span></div>
-      </div>
-      <div style="display:grid;gap:16px">
-        <div style="border:1px solid rgba(242,241,238,.11);border-radius:10px;padding:22px;background:#0C0E11">
-          <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#9BA1A7;margin-bottom:12px">Measured honestly</div>
-          <p style="margin:0;font-size:14px;line-height:1.6;color:#9BA1A7">We gate on <strong style="color:#F2F1EE;font-weight:500">anonymous RSS</strong>, not PSS. PSS penalises exactly the kernel-reclaimable memory a file-mapping design wants to use, and it doesn't exist on macOS or Windows.</p>
-        </div>
-        <div style="border:1px solid rgba(242,241,238,.11);border-radius:10px;padding:22px;background:#0C0E11">
-          <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#9BA1A7;margin-bottom:12px">When a budget fights a control</div>
-          <p style="margin:0;font-size:14px;line-height:1.6;color:#9BA1A7">The security control wins. Changes that cut memory by weakening a control are rejected at review regardless of the benchmark result.</p>
-        </div>
-      </div>
-    </div>
+    <dl class="programs">
+      <div><dt>8smd</dt><dd>the server</dd></div>
+      <div><dt>8sm</dt><dd>the command line, and the main way to use it</dd></div>
+      <div><dt>8sm-agent</dt><dd>an optional local agent</dd></div>
+      <div><dt>8sm-verify</dt><dd>an offline check of the audit trail, the storage and the backups</dd></div>
+    </dl>
+  </div>
+</section>
+</main>
 
-    <div style="margin-top:16px;border:1px solid var(--a,#6EE7A0);border-radius:10px;padding:30px 32px;background:rgba(110,231,160,.05)">
-      <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--a,#6EE7A0);margin-bottom:14px">The comparison, and the falsification</div>
-      <p style="margin:0;max-width:900px;font-family:'IBM Plex Mono',monospace;font-size:19px;line-height:1.5;letter-spacing:-.02em;color:#F2F1EE">Against a pinned OpenBao release — KV v2 only, file or single-node raft, equal <code style="color:var(--a,#6EE7A0)">GOMEMLIMIT</code>, 1M entries, 100 concurrent readers, both constrained to <code style="color:var(--a,#6EE7A0)">memory.max=128 MiB</code> — we must sustain twice the read throughput at equal p99, or equal throughput at a third of the ceiling.</p>
-      <p style="margin:20px 0 0;max-width:760px;font-size:15px;line-height:1.6;color:#9BA1A7">Under load only. An idle comparison between a Go runtime and a Rust binary measures the runtime, not the design. The exact version, config file, and Go environment live in <code style="font-family:'IBM Plex Mono',monospace;color:#C9CFD4">benches/memory/openbao/</code>. <strong style="color:#F2F1EE;font-weight:500">If we meet neither target we declare the memory thesis rejected, demote the budgets to internal targets, and publish the rejection in the repository.</strong> We do not grant ourselves a waiver.</p>
-    </div>
-  </section>
-
-  <section id="compat" style="width:min(1240px,calc(100% - 48px));margin:0 auto;padding:92px 0 0">
-    <div style="display:flex;align-items:baseline;gap:16px;border-bottom:1px solid rgba(242,241,238,.09);padding-bottom:20px">
-      <span style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--a,#6EE7A0);letter-spacing:.14em;font-weight:600">04</span>
-      <h2 style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:clamp(28px,3.3vw,42px);font-weight:600;letter-spacing:-.045em">Adapters at the edge. Neutral at the core.</h2>
-    </div>
-    <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:30px">
-      <div style="border:1px solid rgba(242,241,238,.11);border-radius:10px;padding:24px;background:#0C0E11">
-        <h3 style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:15px;font-weight:600;letter-spacing:-.02em">Vault KV v2 clients</h3>
-        <p style="margin:10px 0 0;font-size:14px;line-height:1.55;color:#9BA1A7">A compatibility adapter for the KV v2 client surface — described as exactly that, never as "full Vault compatibility".</p>
-      </div>
-      <div style="border:1px solid rgba(242,241,238,.11);border-radius:10px;padding:24px;background:#0C0E11">
-        <h3 style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:15px;font-weight:600;letter-spacing:-.02em">External Secrets Operator</h3>
-        <p style="margin:10px 0 0;font-size:14px;line-height:1.55;color:#9BA1A7">Kubernetes reads through ESO, so the cluster gets its values without 8auth becoming cluster software.</p>
-      </div>
-      <div style="border:1px solid rgba(242,241,238,.11);border-radius:10px;padding:24px;background:#0C0E11">
-        <h3 style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:15px;font-weight:600;letter-spacing:-.02em">Published OpenAPI</h3>
-        <p style="margin:10px 0 0;font-size:14px;line-height:1.55;color:#9BA1A7">One universal HTTPS/JSON API described by a document you can generate clients from.</p>
-      </div>
-      <div style="border:1px solid rgba(242,241,238,.11);border-radius:10px;padding:24px;background:#0C0E11">
-        <h3 style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:15px;font-weight:600;letter-spacing:-.02em">Connectors, three ways</h3>
-        <p style="margin:10px 0 0;font-size:14px;line-height:1.55;color:#9BA1A7">One-time import, scheduled import, or read-through — pick the coupling you're willing to run.</p>
-      </div>
-    </div>
-
-    <div style="margin-top:16px;border:1px solid rgba(242,241,238,.11);border-radius:10px;background:#0C0E11;padding:30px 32px">
-      <div style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#9BA1A7;margin-bottom:22px">Rotation is a state machine</div>
-      <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;font-family:'IBM Plex Mono',monospace;font-size:13.5px">
-        <span style="padding:9px 15px;border:1px solid rgba(242,241,238,.16);border-radius:6px;color:#F2F1EE">staged</span>
-        <span style="color:#3A4046">──▶</span>
-        <span style="padding:9px 15px;border:1px solid var(--a,#6EE7A0);border-radius:6px;color:var(--a,#6EE7A0);background:rgba(110,231,160,.07)">promoted</span>
-        <span style="color:#3A4046">──▶</span>
-        <span style="padding:9px 15px;border:1px solid rgba(242,241,238,.16);border-radius:6px;color:#F2F1EE">superseded</span>
-        <span style="color:#3A4046">──▶</span>
-        <span style="padding:9px 15px;border:1px solid rgba(242,241,238,.16);border-radius:6px;color:#9BA1A7">soft-deleted</span>
-        <span style="color:#3A4046">⇄</span>
-        <span style="padding:9px 15px;border:1px solid rgba(242,241,238,.16);border-radius:6px;color:#6EE7A0">undeleted</span>
-        <span style="color:#3A4046">──▶</span>
-        <span style="padding:9px 15px;border:1px solid rgba(255,107,87,.5);border-radius:6px;color:#FF6B57">destroyed</span>
-      </div>
-      <p style="margin:22px 0 0;max-width:780px;font-size:14.5px;line-height:1.6;color:#9BA1A7">Every transition is an audited event. Destruction is the only one that cannot be walked back, and it is deliberately a separate verb from deletion.</p>
-    </div>
-  </section>
-
-  <section id="repo" style="width:min(1240px,calc(100% - 48px));margin:0 auto;padding:92px 0 0">
-    <div style="border:1px solid rgba(242,241,238,.11);border-radius:12px;background:#0C0E11;padding:52px 48px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.85fr);gap:56px;align-items:center">
-      <div>
-        <div style="display:flex;align-items:center;gap:9px;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--a,#6EE7A0);font-weight:600">MIT · no open-core, no BSL</div>
-        <h2 style="margin:18px 0 0;font-family:'IBM Plex Mono',monospace;font-size:clamp(28px,3.4vw,40px);font-weight:600;letter-spacing:-.045em;line-height:1.05">Read it before<br>you trust it.</h2>
-        <p style="margin:18px 0 0;max-width:460px;font-size:16px;line-height:1.55;color:#9BA1A7">The specification, the threat model, the memory benchmarks, and the conditions behind every number are in the repository. So are the boundaries we refuse to cross.</p>
-        <div style="display:flex;gap:10px;margin-top:28px;flex-wrap:wrap">
-          <a href="#top" style="display:flex;align-items:center;gap:9px;padding:13px 20px;background:var(--a,#6EE7A0);color:#0E1013;border-radius:7px;font-family:'IBM Plex Mono',monospace;font-size:13.5px;font-weight:600" style-hover="background:#A6F5C6">github.com/8auth/8sm</a>
-          <a href="docs/" style="padding:13px 20px;border:1px solid rgba(242,241,238,.18);color:#F2F1EE;border-radius:7px;font-family:'IBM Plex Mono',monospace;font-size:13.5px;font-weight:500" style-hover="border-color:rgba(242,241,238,.4)">Documentation</a>
-        </div>
-      </div>
-      <div style="border:1px solid rgba(242,241,238,.1);border-radius:9px;background:#08090A;padding:20px 22px;font-family:'IBM Plex Mono',monospace;font-size:13px;line-height:1.95;color:#9BA1A7">
-        <div style="color:#6A7076">├─ SPEC.md</div>
-        <div style="color:#6A7076">├─ THREAT-MODEL.md</div>
-        <div style="color:#6A7076">├─ benches/memory/openbao/</div>
-        <div style="color:#6A7076">├─ crates/</div>
-        <div style="padding-left:18px;color:#C9CFD4">├─ 8sm <span style="color:#6A7076">(cli)</span></div>
-        <div style="padding-left:18px;color:#C9CFD4">├─ 8smd <span style="color:#6A7076">(server)</span></div>
-        <div style="padding-left:18px;color:#C9CFD4">└─ 8sm-agent</div>
-        <div style="color:#6A7076">├─ openapi.yaml</div>
-        <div style="color:#6A7076">└─ LICENSE <span style="color:var(--a,#6EE7A0)">MIT</span></div>
-      </div>
-    </div>
-  </section>
-
-  <footer style="width:min(1240px,calc(100% - 48px));margin:88px auto 0;border-top:1px solid rgba(242,241,238,.09);padding:36px 0 64px;display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap">
-    <div style="display:flex;gap:12px;align-items:flex-start">
-      <svg viewBox="0 0 512 512" style="width:22px;height:22px;color:var(--a,#6EE7A0);display:block;margin-top:2px" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M256 76a88 88 0 1 0 0 176 88 88 0 1 0 0-176Zm0 40a48 48 0 1 1 0 96 48 48 0 1 1 0-96Z"></path><path fill="currentColor" fill-rule="evenodd" d="M256 212a112 112 0 1 0 0 224 112 112 0 1 0 0-224Zm0 40a72 72 0 1 1 0 144 72 72 0 1 1 0-144ZM237.02 315.36A28.16 28.16 0 1 1 274.98 315.36A35.84 35.84 0 1 1 237.02 315.36Z"></path></svg>
-      <div style="font-family:'IBM Plex Mono',monospace;font-size:12.5px;line-height:1.7;color:#6A7076">
-        <div style="color:#F2F1EE;font-weight:500"><span style="color:var(--a,#6EE7A0)">8</span>auth Secrets</div>
-        <div>Secrets, beside the app.</div>
-      </div>
-    </div>
-    <p style="margin:0;max-width:640px;font-size:12.5px;line-height:1.7;color:#6A7076">Status: pre-1.0. Capabilities on this page are drawn from the published specification and its CI gates; where something is not yet implemented the repository says so. Performance figures are engineering budgets with published measurement conditions, not category claims. Product names pending trademark clearance.</p>
-  </footer>
-</div>
-
-</x-dc>
-<script type="text/x-dc" data-dc-script data-props="{&quot;accent&quot;:{&quot;editor&quot;:&quot;color&quot;,&quot;default&quot;:&quot;#6EE7A0&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;options&quot;:[&quot;#6EE7A0&quot;,&quot;#FFA630&quot;,&quot;#0F66F5&quot;,&quot;#F2F1EE&quot;],&quot;section&quot;:&quot;Brand&quot;}}">
-class Component extends DCLogic {
-  rootRef = React.createRef();
-  apply() {
-    const n = this.rootRef.current;
-    if (n) n.style.setProperty("--a", this.props.accent ?? "#6EE7A0");
-  }
-  componentDidMount() { this.apply(); }
-  componentDidUpdate() { this.apply(); }
-  renderVals() {
-    return { rootRef: this.rootRef };
-  }
-}
-</script>
+<footer class="wrap foot">
+  <div class="mono"><svg class="mark" viewBox="0 0 512 512" width="22" height="22" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M256 76a88 88 0 1 0 0 176 88 88 0 1 0 0-176Zm0 40a48 48 0 1 1 0 96 48 48 0 1 1 0-96Z"/><path fill="currentColor" fill-rule="evenodd" d="M256 212a112 112 0 1 0 0 224 112 112 0 1 0 0-224Zm0 40a72 72 0 1 1 0 144 72 72 0 1 1 0-144ZM237.02 315.36A28.16 28.16 0 1 1 274.98 315.36A35.84 35.84 0 1 1 237.02 315.36Z"/></svg><div><b>8auth Secrets</b>Secrets, beside the app.</div></div>
+  <div>
+    <p>In development. There's no release yet, so don't use it for real secrets. What you read here is what we plan to build, and it can change.</p>
+    <nav aria-label="Footer"><a href="docs/index.html">planned quickstart</a><a href="brand/index.html">brand</a><a href="https://github.com/8auth">github</a></nav>
+  </div>
+</footer>
 </body>
 </html>
