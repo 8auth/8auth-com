@@ -1,1 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="128 60 256 392" role="img" aria-label="8auth"><path fill="#6EE7A0" fill-rule="evenodd" d="M198 76h116a30 30 0 0 1 30 30v116a30 30 0 0 1-30 30H198a30 30 0 0 1-30-30V106a30 30 0 0 1 30-30Zm22 44h72a8 8 0 0 1 8 8v72a8 8 0 0 1-8 8h-72a8 8 0 0 1-8-8v-72a8 8 0 0 1 8-8Z"></path><path fill="#6EE7A0" fill-rule="evenodd" d="M182 212h148a38 38 0 0 1 38 38v148a38 38 0 0 1-38 38H182a38 38 0 0 1-38-38V250a38 38 0 0 1 38-38Zm22 44h104a10 10 0 0 1 10 10v104a10 10 0 0 1-10 10H204a10 10 0 0 1-10-10V266a10 10 0 0 1 10-10Z"></path></svg>
+<svg xmlns="http://www.w3.org/2000/svg" class="favicon-8auth" width="16" height="16" viewBox="76 76 360 360" preserveAspectRatio="xMidYMid meet" fill="currentColor" role="img" aria-label="8auth">
+  <style>
+    .favicon-8auth { color: #0F5C42; color: var(--8-mark, var(--8-phosphor, #0F5C42)); }
+    @media (prefers-color-scheme: dark) {
+      .favicon-8auth { color: #6EE7A0; color: var(--8-mark, var(--8-phosphor, #6EE7A0)); }
+    }
+  </style>
+  <path fill-rule="evenodd" d="M198 76h116a30 30 0 0 1 30 30v116a30 30 0 0 1-30 30H198a30 30 0 0 1-30-30V106a30 30 0 0 1 30-30Zm22 44h72a8 8 0 0 1 8 8v72a8 8 0 0 1-8 8h-72a8 8 0 0 1-8-8v-72a8 8 0 0 1 8-8Z"/>
+  <path fill-rule="evenodd" d="M182 212h148a38 38 0 0 1 38 38v148a38 38 0 0 1-38 38H182a38 38 0 0 1-38-38V250a38 38 0 0 1 38-38Zm22 44h104a10 10 0 0 1 10 10v104a10 10 0 0 1-10 10H204a10 10 0 0 1-10-10V266a10 10 0 0 1 10-10Z"/>
+</svg>

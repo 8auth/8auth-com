@@ -4,14 +4,38 @@
 
 | File | Use |
 |---|---|
-| `marks/8auth-glyph-current.svg` | Preferred for code — inherits `currentColor`. |
-| `marks/8auth-glyph-phosphor.svg` | Amber on dark grounds. |
-| `marks/8auth-glyph-ink.svg` | On amber or paper grounds. |
+| `marks/8auth-mark.svg` | The default. One file for every size, light and dark. |
+| `marks/8auth-glyph-phosphor.svg` | Fixed phosphor green, for dark grounds only. |
+| `marks/8auth-glyph-ink.svg` | Fixed ink, for phosphor or paper grounds. |
 | `marks/8auth-glyph-paper.svg` | Knockout on photography or dense colour. |
 | `marks/8auth-appicon-dark.svg` | App icon, primary. |
 | `marks/8auth-appicon-phosphor.svg` | App icon, inverse. |
 | `marks/8auth-cell-glyph.svg` | Squared variant for mono-type contexts and stickers. |
 | `marks/8auth-favicon-16.svg` | 16 px favicon — keyhole removed on purpose. |
+
+### One mark, any size, any theme
+
+Each glyph file is cropped to the artwork (224 × 360), so it fills whatever box you
+give it and keeps its proportions. Set one dimension and leave the other to follow.
+
+```html
+<img src="brand/marks/8auth-mark.svg" height="48" alt="8auth">
+
+<link rel="stylesheet" href="brand/8auth-mark.css">
+<span class="mark-8auth-box" style="--8-mark-size: 48px" role="img" aria-label="8auth"></span>
+```
+
+- **As an image** it is `#0F5C42` in light mode and `#6EE7A0` in dark mode. It follows
+  the page's `color-scheme`, which `8auth-tokens.css` sets from `data-theme`, and
+  otherwise the reader's system setting.
+- **As a mask** (`.mark-8auth-box`) or **inline**, it follows `--8-phosphor`.
+- `--8-mark` overrides the colour for those two, for example `--8-mark: currentColor`.
+- As an image or a mask under 24 px high, the keyhole drops out on its own.
+- The app icons take `--8-icon-ground` and `--8-icon-mark` when inline.
+- A mask needs the page to come from a web server. Browsers block it on `file://`.
+
+Measured contrast: 7.07:1 for the light-mode green on paper and 12.91:1 for phosphor
+on void.
 
 Minimum size: 24 px for the aperture glyph, 16 px for the cell glyph.
 Clear space: the app-icon container is the clear space; standalone, keep one

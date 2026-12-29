@@ -1,0 +1,13 @@
+.mark-8auth-box {
+  display: inline-block;
+  height: var(--8-mark-size, 1em);
+  aspect-ratio: 224 / 360;
+  background-color: var(--8-mark, var(--8-phosphor, #0F5C42));
+  -webkit-mask: url("marks/8auth-mark.svg") no-repeat center / contain;
+  mask: url("marks/8auth-mark.svg") no-repeat center / contain;
+  print-color-adjust: exact;
+}
+
+@media (forced-colors: active) {
+  .mark-8auth-box { background-color: CanvasText; }
+}

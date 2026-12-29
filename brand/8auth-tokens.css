@@ -1,6 +1,8 @@
 /* 8auth brand system v1.0 — terminal-native
    Dark is the default theme. Light mode is a documented inversion, not a second brand. */
 :root {
+  color-scheme: dark;
+
   /* ground */
   --8-void: #08090A;
   --8-panel: #0C0E11;
@@ -58,6 +60,7 @@
 }
 
 [data-theme="light"] {
+  color-scheme: light;
   --8-void: #F2F1EE;
   --8-panel: #FFFFFF;
   --8-raised: #FAF9F6;

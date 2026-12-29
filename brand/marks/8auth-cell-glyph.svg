@@ -1,1 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="8auth"><path fill="currentColor" fill-rule="evenodd" d="M198 76h116a30 30 0 0 1 30 30v116a30 30 0 0 1-30 30H198a30 30 0 0 1-30-30V106a30 30 0 0 1 30-30Zm22 40h72a12 12 0 0 1 12 12v72a12 12 0 0 1-12 12h-72a12 12 0 0 1-12-12v-72a12 12 0 0 1 12-12Z"></path><path fill="currentColor" fill-rule="evenodd" d="M182 212h148a38 38 0 0 1 38 38v148a38 38 0 0 1-38 38H182a38 38 0 0 1-38-38V250a38 38 0 0 1 38-38Zm18 40h112a16 16 0 0 1 16 16v112a16 16 0 0 1-16 16H200a16 16 0 0 1-16-16V268a16 16 0 0 1 16-16Z"></path><path fill="currentColor" d="M240 284h32a12 12 0 0 1 12 12v36a12 12 0 0 1-12 12h-32a12 12 0 0 1-12-12v-36a12 12 0 0 1 12-12Zm2 56h28l6 40h-40Z"></path></svg>
+<svg xmlns="http://www.w3.org/2000/svg" class="cell-8auth" width="224" height="360" viewBox="144 76 224 360" preserveAspectRatio="xMidYMid meet" overflow="visible" fill="currentColor" role="img" aria-label="8auth">
+  <style>
+    .cell-8auth { color: #0F5C42; color: var(--8-mark, var(--8-phosphor, #0F5C42)); }
+    @media (prefers-color-scheme: dark) {
+      .cell-8auth { color: #6EE7A0; color: var(--8-mark, var(--8-phosphor, #6EE7A0)); }
+    }
+  </style>
+  <path fill-rule="evenodd" d="M198 76h116a30 30 0 0 1 30 30v116a30 30 0 0 1-30 30H198a30 30 0 0 1-30-30V106a30 30 0 0 1 30-30Zm22 40h72a12 12 0 0 1 12 12v72a12 12 0 0 1-12 12h-72a12 12 0 0 1-12-12v-72a12 12 0 0 1 12-12Z"/>
+  <path fill-rule="evenodd" d="M182 212h148a38 38 0 0 1 38 38v148a38 38 0 0 1-38 38H182a38 38 0 0 1-38-38V250a38 38 0 0 1 38-38Zm18 40h112a16 16 0 0 1 16 16v112a16 16 0 0 1-16 16H200a16 16 0 0 1-16-16V268a16 16 0 0 1 16-16Z"/>
+  <path d="M240 284h32a12 12 0 0 1 12 12v36a12 12 0 0 1-12 12h-32a12 12 0 0 1-12-12v-36a12 12 0 0 1 12-12Zm2 56h28l6 40h-40Z"/>
+</svg>
