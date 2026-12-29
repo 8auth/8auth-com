@@ -17,7 +17,7 @@ ring.
 | `marks/8auth-appicon-dark.svg` | App icon, primary. |
 | `marks/8auth-appicon-phosphor.svg` | App icon, inverse. |
 | `marks/8auth-cell-glyph.svg` | Squared variant for mono-type contexts and stickers. |
-| `marks/8auth-favicon-16.svg` | 16 px favicon, without the small 8 on purpose. |
+| `marks/8auth-favicon.svg` | The favicon: the round mark with a short line as the keyhole, light and dark. |
 
 ### One mark, any size, any theme
 
@@ -36,7 +36,8 @@ bottom, so it drops into any square slot and keeps its proportions.
   otherwise the reader's system setting.
 - **As a mask** (`.logo-8auth-box`) or **inline**, it follows `--8-phosphor`.
 - `--8-logo` overrides the colour for those two, for example `--8-logo: currentColor`.
-- As an image or a mask under 24 px high, the small 8 drops out on its own.
+- As an image or a mask under 24 px high, the small 8 turns into a short line on its own, so the
+  lower ring is never empty.
 - The app icons take `--8-icon-ground` and `--8-icon-mark` when inline.
 - A mask needs the page to come from a web server. Browsers block it on `file://`.
 
@@ -54,7 +55,8 @@ A PNG can't adapt, so pick by background. All are square and transparent, at 512
 | `8auth-logo-dark-*.png` | Dark backgrounds | 12.91:1 on void |
 | `8auth-logo-any-*.png` | Unknown background, such as email or chat | 4.05:1 on void, 4.35:1 on paper |
 
-Minimum size: 24 px for the aperture glyph, 16 px for the cell glyph.
+Minimum size: 24 px for the aperture glyph, 16 px for the cell glyph. The logo and the
+  favicon go down to 16 px, with the line.
 Clear space: the app-icon container is the clear space; standalone, keep one
 ring-weight (40/512 of the mark height) clear on all sides.
 
